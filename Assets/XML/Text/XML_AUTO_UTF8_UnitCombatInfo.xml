@@ -30,6 +30,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Огнестрельные юниты</Russian>
+		<Hungarian>Puskaporos Egységek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_MELEE</Tag>
@@ -61,6 +62,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Рукопашные юниты</Russian>
+		<Hungarian>Közelharci Egységek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_MOUNTED</Tag>
@@ -92,6 +94,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Конные юниты</Russian>
+		<Hungarian>Lovas Egységek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_NAVAL_MILITARY</Tag>
@@ -127,6 +130,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Боевые корабли</Russian>
+		<Hungarian>Hadihajók</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_NAVAL_PIRACY</Tag>
@@ -161,6 +165,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пираты</Russian>
+		<Hungarian>Kalózhajók</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_NAVAL_TRADE</Tag>
@@ -196,6 +201,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Торговые корабли</Russian>
+		<Hungarian>Kereskedelmi Hajók</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCOMBAT_SIEGE</Tag>
@@ -227,5 +233,6 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Осадные орудия</Russian>
+		<Hungarian>Ostromfegyverek</Hungarian>
 	</TEXT>
 </Civ4GameText>
