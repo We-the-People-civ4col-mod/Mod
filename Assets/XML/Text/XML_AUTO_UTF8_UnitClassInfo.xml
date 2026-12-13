@@ -2226,6 +2226,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер оружейник:Мастера оружейники</Russian>
+		<Hungarian>Fegyverkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HEAVY_ARTILLERY</Tag>
@@ -2260,6 +2261,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Тяжелая артиллерия</Russian>
+		<Hungarian>Nehéztüzérség</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HEMP_PLANTER</Tag>
@@ -2290,6 +2292,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор конопли:Опытные плантаторы конопли</Russian>
+		<Hungarian>Tapasztalt Kendertermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HESSIAN</Tag>
@@ -2300,6 +2303,7 @@
 		<Italian>Hessian:Hessians</Italian>
 		<Spanish>Hessian:Hessians</Spanish>
 		<Russian>Гессенские наемники</Russian>
+		<Hungarian>Hesseni Zsoldos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HIDES</Tag>
@@ -2330,6 +2334,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Коровьи шкуры</Russian>
+		<Hungarian>Marhabőr</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HUMPBACK_WHALE</Tag>
@@ -2360,6 +2365,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Горбатый кит</Russian>
+		<Hungarian>Hosszúszárnyú Bálna</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HUNTER</Tag>
@@ -2394,6 +2400,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный охотник:Опытные охотники</Russian>
+		<Hungarian>Tapasztalt Vadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDENTURED_SERVANT</Tag>
@@ -2420,6 +2427,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Кабальный слуга:Кабальные слуги</Russian>
+		<Hungarian>Szerződéses Szolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDIGO</Tag>
@@ -2450,6 +2458,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Индиго</Russian>
+		<Hungarian>Indigó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDIGO_PLANTER</Tag>
@@ -2476,6 +2485,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор индиго:Опытные плантаторы индиго</Russian>
+		<Hungarian>Tapasztalt Indigótermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_JAGUAR</Tag>
@@ -2506,6 +2516,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ягуар</Russian>
+		<Hungarian>Jaguár</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_KRAKEN</Tag>
@@ -2536,6 +2547,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кракен</Russian>
+		<Hungarian>Óriáspolip</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LEATHER</Tag>
@@ -2566,6 +2578,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Выделанная кожа</Russian>
+		<Hungarian>Bőráru</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LIGHT_ARTILLERY</Tag>
@@ -2600,6 +2613,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Легкая артиллерия</Russian>
+		<Hungarian>Könnyűtüzérség</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUMBER</Tag>
@@ -2626,6 +2640,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиломатериалы</Russian>
+		<Hungarian>Épületfa</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUMBERJACK</Tag>
@@ -2656,6 +2671,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный лесоруб:Опытные лесорубы</Russian>
+		<Hungarian>Tapasztalt Favágó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUXURY_GOODS</Tag>
@@ -2690,6 +2706,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Предметы роскоши</Russian>
+		<Hungarian>Luxuscikk</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LYNX</Tag>
@@ -2720,6 +2737,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Рысь</Russian>
+		<Hungarian>Hiúz</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MERCHANTMAN</Tag>
@@ -2750,6 +2768,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Торговый корабль:Торговые корабли</Russian>
+		<Hungarian>Kereskedőhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MILITIA</Tag>
@@ -2784,6 +2803,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Вооруженный колонист:Вооруженные колонисты</Russian>
+		<Hungarian>Polgárőr</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MINER</Tag>
@@ -2814,6 +2834,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный рудокоп:Опытные рудокопы</Russian>
+		<Hungarian>Tapasztalt Bányász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MORTAR</Tag>
@@ -2848,6 +2869,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мортира:Мортиры</Russian>
+		<Hungarian>Mozsárágyú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MOUNTED_CONQUISTADOR</Tag>
