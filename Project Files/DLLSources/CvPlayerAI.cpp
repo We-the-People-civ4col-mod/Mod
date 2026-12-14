@@ -13615,20 +13615,15 @@ void CvPlayerAI::AI_doSuppressRevolution()
 {
 	const HandicapTypes eHandicap = GC.getGameINLINE().getHandicapType();
 
-	// First‐time init: set counters and reveal map
+	// First‐time init: set counters
+	// The map is not revealed here: since the refactoring of May 2025 (commit 2cf24c2a) the reveal stood in this init block, before the checks for the war against a colony
+	// and for ships in Europe, so every AI saw the whole map from turn 1. Before, only the king saw it, once he was at war with a colony and had ships in Europe
+	// (TAC - AI Revolution, koma13): the reveal is back there, see below.
 	if (AI_getLastWave() == -1)
 	{
 		AI_setLastWave(0);
 		AI_setWaveIndex(0);
-		for (int i = 0; i < GC.getMap().numPlotsINLINE(); ++i)
-		{
-			CvPlot* pPlot = GC.getMap().plotByIndexINLINE(i);
-			if (pPlot)
-			{
-				pPlot->setRevealed(getTeam(), true, false, NO_TEAM);
-			}
-				}
-			}
+	}
 
 	// Early exit if all waves sent
 	const int iNumWaves = GC.getHandicapInfo(eHandicap).getNumWaves();
@@ -13745,6 +13740,20 @@ void CvPlayerAI::AI_doSuppressRevolution()
 	}
 	if (iShipCount == 0)
 		return;
+
+	// The king sees the whole map for his invasion once he is at war with a colony and has ships in Europe (as before the refactoring of May 2025),
+	// not before the first wave is sent (setRevealed does nothing for a plot that is revealed already, so it costs little while the first wave waits for its delay)
+	if (AI_getWaveIndex() == 0)
+	{
+		for (int i = 0; i < GC.getMap().numPlotsINLINE(); ++i)
+		{
+			CvPlot* pRevealPlot = GC.getMap().plotByIndexINLINE(i);
+			if (pRevealPlot != NULL)
+			{
+				pRevealPlot->setRevealed(getTeam(), true, false, NO_TEAM);
+			}
+		}
+	}
 
 	// Delay logic: first wave fires immediately; later only after iWaveTurns
 	const int iWaveTurns = GC.getHandicapInfo(eHandicap).getWaveTurns();
