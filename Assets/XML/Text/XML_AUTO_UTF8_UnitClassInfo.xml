@@ -33,6 +33,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Африканский раб:Африканские рабы</Russian>
+		<Hungarian>Afrikai Rabszolga:Afrikai Rabszolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ALLIGATOR</Tag>
@@ -63,6 +64,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Аллигатор</Russian>
+		<Hungarian>Aligátor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BARLEY</Tag>
@@ -93,6 +95,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ячмень</Russian>
+		<Hungarian>Árpa</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEAR_BLACK</Tag>
@@ -123,6 +126,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Черный медведь</Russian>
+		<Hungarian>Fekete Medve</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEAR_POLAR</Tag>
@@ -153,6 +157,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Полярный медведь</Russian>
+		<Hungarian>Jegesmedve</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BEER</Tag>
@@ -183,6 +188,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиво</Russian>
+		<Hungarian>Sör</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BIG_COASTAL_SHIP</Tag>
@@ -212,6 +218,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Большой прибрежный корабль:Большие прибрежные корабли</Russian>
+		<Hungarian>Nagy Partmenti Hajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BISHOP</Tag>
@@ -246,6 +253,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Епископ:Епископы</Russian>
+		<Hungarian>Érsek:Érsek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BLACKSMITH</Tag>
@@ -276,6 +284,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер кузнец:Мастера кузнецы</Russian>
+		<Hungarian>Kovácsmester:Kovácsmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BREWER</Tag>
@@ -310,6 +319,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер пивовар:Мастера пивовары</Russian>
+		<Hungarian>Sörfőzőmester:Sörfőzőmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BRIGANTINE</Tag>
@@ -344,6 +354,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Бригантина:Бригантины</Russian>
+		<Hungarian>Brigantin:Brigantin</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SLAVE_CARAVEL</Tag>
@@ -392,6 +403,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Невольничий барк:Невольничьи барки</Russian>
+		<Hungarian>Rabszolgahajó:Rabszolgahajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BUTCHER</Tag>
@@ -426,6 +438,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер мясник:Мастера мясники</Russian>
+		<Hungarian>Hentesmester:Hentesmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CANNONS</Tag>
@@ -448,6 +461,7 @@
 		<Italian>Cannoni</Italian>
 		<Spanish>Cañones</Spanish>
 		<Russian>Пушки</Russian>
+		<Hungarian>Ágyú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARAVEL</Tag>
@@ -482,6 +496,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Каравелла:Каравеллы</Russian>
+		<Hungarian>Karavella</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WAR_CARAVEL</Tag>
@@ -550,6 +565,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Каравелла Редонда:Каравеллы Редонды</Russian>
+		<Hungarian>Karavella Redonda:Karavella Redonda</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_NAO</Tag>
@@ -614,6 +630,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер плотник:Мастера плотники</Russian>
+		<Hungarian>Ácsmester:Ácsmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARRACK</Tag>
@@ -636,6 +653,7 @@
 		<Italian>Caracca:Caracche</Italian>
 		<Spanish>Carrack:Carracks</Spanish>
 		<Russian>Каракка:Каракки</Russian>
+		<Hungarian>Prérikocsi:Prérikocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CARRIER</Tag>
@@ -658,6 +676,7 @@
 		<Italian>Conestoga:Conestogas</Italian>
 		<Spanish>Conestoga:Conestogas</Spanish>
 		<Russian>Конестогская повозка:Конестогские повозки</Russian>
+		<Hungarian>Prérikocsi:Prérikocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CHRISTIAN_MISSIONARY</Tag>
@@ -692,6 +711,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Миссионер иезуит:Миссионеры иезуиты</Russian>
+		<Hungarian>Jezsuita Misszionárius:Jezsuita Misszionárius</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FAILED_MISSIONARY</Tag>
@@ -716,6 +736,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Разочаровавшийся миссионер:Разочаровавшиеся миссионеры</Russian>
+		<Hungarian>Hitehagyott Misszionárius:Hitehagyott Misszionárius</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FAILED_TRADER</Tag>
@@ -740,6 +761,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Неудачливый торговец:Неудачливые торговцы</Russian>
+		<Hungarian>Bukott Kereskedő:Bukott Kereskedő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CIGARS</Tag>
@@ -766,6 +788,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Сигары</Russian>
+		<Hungarian>Szivar</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CLOTH</Tag>
@@ -796,6 +819,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ткань</Russian>
+		<Hungarian>Kelme</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COATS</Tag>
@@ -822,6 +846,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Пальто</Russian>
+		<Hungarian>Kabát</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COCA_COLLECTOR</Tag>
@@ -852,6 +877,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный сборщик коки:Опытные сборщики коки</Russian>
+		<Hungarian>Tapasztalt Kokalevél Gyűjtő:Tapasztalt Kokalevél Gyűjtő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COCA_LEAVES</Tag>
@@ -882,6 +908,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Листья коки</Russian>
+		<Hungarian>Kokalevél</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COCOA</Tag>
@@ -908,6 +935,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Какао</Russian>
+		<Hungarian>Kakaó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COCOA_FRUITS</Tag>
@@ -930,6 +958,7 @@
 		<Italian>Frutta di cacao</Italian>
 		<Spanish>Fruta del cacao</Spanish>
 		<Russian>Плоды какао</Russian>
+		<Hungarian>Kakaóbab</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COCOA_PLANTER</Tag>
@@ -940,6 +969,7 @@
 		<Italian>Expert Cocoa Planter:Expert Cocoa Planters</Italian>
 		<Spanish>Expert Cocoa Planter:Expert Cocoa Planters</Spanish>
 		<Russian>Опытный плантатор какао:Опытные плантаторы какао</Russian>
+		<Hungarian>Tapasztalt Kakaóbab Termesztő:Tapasztalt Kakaóbab Termesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COFFEE</Tag>
@@ -970,6 +1000,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кофе</Russian>
+		<Hungarian>Kávé</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COFFEE_BERRIES</Tag>
@@ -988,6 +1019,7 @@
 		<Italian>Bacche di caffè</Italian>
 		<Spanish>Bayas de café</Spanish>
 		<Russian>Кофейные ягоды</Russian>
+		<Hungarian>Kávé Bogyó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COFFEE_PLANTER</Tag>
@@ -1018,6 +1050,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор кофе:Опытные плантаторы кофе</Russian>
+		<Hungarian>Tapasztalt Kávétermesztő:Tapasztalt Kávétermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COLONIST</Tag>
@@ -1048,6 +1081,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Свободный колонист:Свободные колонисты</Russian>
+		<Hungarian>Szabad Gyarmatosító:Szabad Gyarmatosító</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COLOURED_CLOTH</Tag>
@@ -1078,6 +1112,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Цветная ткань</Russian>
+		<Hungarian>Színezett Kelme</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CONQUISTADOR</Tag>
@@ -1112,6 +1147,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Конкистадор:Конкистадоры</Russian>
+		<Hungarian>Konkvisztádor:Konkvisztádor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CONTINENTAL_GUARD</Tag>
@@ -1122,6 +1158,7 @@
 		<Italian>Continental Guard:Continental Guards</Italian>
 		<Spanish>Continental Guard:Continental Guards</Spanish>
 		<Russian>Континентальная гвардия</Russian>
+		<Hungarian>Kontinentális Gárdista:Kontinentális Gárdista</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_BUCCANNEER</Tag>
@@ -1142,6 +1179,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Буканьер:Буканьеры</Russian>
+		<Hungarian>Martalóc:Martalóc</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SLAVE_HUNTER</Tag>
@@ -1166,6 +1204,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Охотник на рабов:Охотники на рабов</Russian>
+		<Hungarian>Rabszolgavadász:Rabszolgavadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SLAVE_MASTER</Tag>
@@ -1190,6 +1229,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Надсмотрщик за рабами:Надсмотрщики за рабами</Russian>
+		<Hungarian>Rabszolgafelügyelő:Rabszolgafelügyelő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CONVERTED_NATIVE</Tag>
@@ -1220,6 +1260,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Крещеный индеец:Крещеные индейцы</Russian>
+		<Hungarian>Megtérített Indián:Megtérített Indián</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CORVETTE</Tag>
@@ -1254,6 +1295,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Корвет:Корветы</Russian>
+		<Hungarian>Korvett:Korvett</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_NAVAL_BRIG</Tag>
@@ -1278,6 +1320,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Военно-морской бриг:Военно-морские бриги</Russian>
+		<Hungarian>Csatabrigg:Csatabrigg</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COTTON</Tag>
@@ -1308,6 +1351,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Хлопок</Russian>
+		<Hungarian>Gyapot</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COTTON_PLANTER</Tag>
@@ -1338,6 +1382,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный хлопкороб:Опытные хлопкоробы</Russian>
+		<Hungarian>Tapasztalt Gyapottermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COUGAR</Tag>
@@ -1368,6 +1413,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пума</Russian>
+		<Hungarian>Puma</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_CRIMINAL</Tag>
@@ -1394,6 +1440,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Каторжник:Каторжники</Russian>
+		<Hungarian>Piti Bűnöző:Piti Bűnöző</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_DISTILLER</Tag>
@@ -1424,6 +1471,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер винокур:Мастера винокуры</Russian>
+		<Hungarian>Lepárlómester:Lepárlómester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_DOCTOR</Tag>
@@ -1454,6 +1502,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Знаменитый медик:Знаменитые медики</Russian>
+		<Hungarian>Neves Orvos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_DYER</Tag>
@@ -1484,6 +1533,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер красильщик:Мастера красильщики</Russian>
+		<Hungarian>Festőmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_EMIGRANT</Tag>
@@ -1514,6 +1564,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Политический беженец:Политические беженцы</Russian>
+		<Hungarian>Politikai Menekült</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_EUROPEAN_LINE_INFANTRY</Tag>
@@ -1544,6 +1595,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Европейская линейная пехота:Европейские линейные пехоты</Russian>
+		<Hungarian>Európai Sorkatona</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FARMER</Tag>
@@ -1574,10 +1626,11 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный фермер:Опытные фермеры</Russian>
+		<Hungarian>Tapasztalt Földműves</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FISHERMAN</Tag>
-		<English>Expert Fisherman:Expert Fishermen</English>
+		<English>Expert Fisher:Expert Fishers</English>
 		<Portuguese>
 			<Text>Pescador:Pescadores</Text>
 			<Gender>Male</Gender>
@@ -1604,6 +1657,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный рыболов:Опытные рыболовы</Russian>
+		<Hungarian>Tapasztalt Halász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FISHING_BOAT</Tag>
@@ -1634,6 +1688,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Рыбацкая лодка:Рыбацкие лодки</Russian>
+		<Hungarian>Halászhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FLUYT</Tag>
@@ -1656,6 +1711,7 @@
 		<Italian>Fluyt:Fluyts</Italian>
 		<Spanish>Fluyt:Fluyts</Spanish>
 		<Russian>Флейт:Флейты</Russian>
+		<Hungarian>Fleute</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FRIGATE</Tag>
@@ -1686,6 +1742,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Фрегат:Фрегаты</Russian>
+		<Hungarian>Fregatt</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HEAVY_FRIGATE</Tag>
@@ -1746,6 +1803,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевский фрегат:Королевские фрегаты</Russian>
+		<Hungarian>Királyi Fregatt</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FUR</Tag>
@@ -1772,6 +1830,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Мех</Russian>
+		<Hungarian>Prém</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FURNITURE</Tag>
@@ -1790,6 +1849,7 @@
 		<Italian>Mobili</Italian>
 		<Spanish>Muebles</Spanish>
 		<Russian>Мебель</Russian>
+		<Hungarian>Bútor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FURNITURE_MAKER</Tag>
@@ -1824,6 +1884,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер краснодеревщик:Мастера краснодеревщики</Russian>
+		<Hungarian>Asztalosmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FUR_TRADER</Tag>
@@ -1854,6 +1915,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер скорняк:Мастера скорняки</Russian>
+		<Hungarian>Kabátkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GALLEON</Tag>
@@ -1884,6 +1946,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Галеон:Галеоны</Russian>
+		<Hungarian>Galleon</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WAR_GALLEON</Tag>
@@ -1934,6 +1997,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Губернатор:Губернаторы</Russian>
+		<Hungarian>Kormányzó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GRAPES</Tag>
@@ -1964,6 +2028,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Виноград</Russian>
+		<Hungarian>Szőlő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GRAPES_PICKER</Tag>
@@ -1998,6 +2063,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный сборщик винограда:Опытные сборщики винограда</Russian>
+		<Hungarian>Tapasztalt Szőlőtermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GREATWHITE</Tag>
@@ -2028,6 +2094,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Большая белая акула</Russian>
+		<Hungarian>Nagy Fehér Cápa</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GREAT_ADMIRAL</Tag>
@@ -2062,6 +2129,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Великий Адмирал:Великие Адмиралы</Russian>
+		<Hungarian>Nagy Admirális</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GREAT_GENERAL</Tag>
@@ -2096,6 +2164,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Великий Генерал:Великие Генералы</Russian>
+		<Hungarian>Nagy Tábornok</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GRIZZLY</Tag>
@@ -2126,6 +2195,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Гризли</Russian>
+		<Hungarian>Szürkemedve</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_GUNSMITH</Tag>
@@ -2156,6 +2226,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер оружейник:Мастера оружейники</Russian>
+		<Hungarian>Fegyverkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HEAVY_ARTILLERY</Tag>
@@ -2190,6 +2261,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Тяжелая артиллерия</Russian>
+		<Hungarian>Nehéztüzérség</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HEMP_PLANTER</Tag>
@@ -2220,6 +2292,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор конопли:Опытные плантаторы конопли</Russian>
+		<Hungarian>Tapasztalt Kendertermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HESSIAN</Tag>
@@ -2230,6 +2303,7 @@
 		<Italian>Hessian:Hessians</Italian>
 		<Spanish>Hessian:Hessians</Spanish>
 		<Russian>Гессенские наемники</Russian>
+		<Hungarian>Hesseni Zsoldos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HIDES</Tag>
@@ -2260,6 +2334,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Коровьи шкуры</Russian>
+		<Hungarian>Marhabőr</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HUMPBACK_WHALE</Tag>
@@ -2290,6 +2365,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Горбатый кит</Russian>
+		<Hungarian>Hosszúszárnyú Bálna</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HUNTER</Tag>
@@ -2324,6 +2400,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный охотник:Опытные охотники</Russian>
+		<Hungarian>Tapasztalt Vadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDENTURED_SERVANT</Tag>
@@ -2350,6 +2427,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Кабальный слуга:Кабальные слуги</Russian>
+		<Hungarian>Szerződéses Szolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDIGO</Tag>
@@ -2380,6 +2458,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Индиго</Russian>
+		<Hungarian>Indigó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_INDIGO_PLANTER</Tag>
@@ -2406,6 +2485,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор индиго:Опытные плантаторы индиго</Russian>
+		<Hungarian>Tapasztalt Indigótermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_JAGUAR</Tag>
@@ -2436,6 +2516,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ягуар</Russian>
+		<Hungarian>Jaguár</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_KRAKEN</Tag>
@@ -2466,6 +2547,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кракен</Russian>
+		<Hungarian>Óriáspolip</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LEATHER</Tag>
@@ -2496,6 +2578,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Выделанная кожа</Russian>
+		<Hungarian>Bőráru</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LIGHT_ARTILLERY</Tag>
@@ -2530,6 +2613,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Легкая артиллерия</Russian>
+		<Hungarian>Könnyűtüzérség</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUMBER</Tag>
@@ -2556,6 +2640,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиломатериалы</Russian>
+		<Hungarian>Épületfa</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUMBERJACK</Tag>
@@ -2586,6 +2671,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный лесоруб:Опытные лесорубы</Russian>
+		<Hungarian>Tapasztalt Favágó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LUXURY_GOODS</Tag>
@@ -2620,6 +2706,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Предметы роскоши</Russian>
+		<Hungarian>Luxuscikk</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_LYNX</Tag>
@@ -2650,6 +2737,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Рысь</Russian>
+		<Hungarian>Hiúz</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MERCHANTMAN</Tag>
@@ -2680,6 +2768,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Торговый корабль:Торговые корабли</Russian>
+		<Hungarian>Kereskedőhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MILITIA</Tag>
@@ -2714,6 +2803,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Вооруженный колонист:Вооруженные колонисты</Russian>
+		<Hungarian>Polgárőr</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MINER</Tag>
@@ -2744,6 +2834,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный рудокоп:Опытные рудокопы</Russian>
+		<Hungarian>Tapasztalt Bányász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MORTAR</Tag>
@@ -2778,6 +2869,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мортира:Мортиры</Russian>
+		<Hungarian>Mozsárágyú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_MOUNTED_CONQUISTADOR</Tag>
