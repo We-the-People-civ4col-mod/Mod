@@ -3579,6 +3579,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер плетения канатов:Мастера плетения канатов</Russian>
+		<Hungarian>Kötélkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_CAVALRY</Tag>
@@ -3613,6 +3614,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевский кавалерист:Королевские кавалеристы</Russian>
+		<Hungarian>Királyi Lovas</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_DRAGOON</Tag>
@@ -3647,6 +3649,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевский драгун:Королевские драгуны</Russian>
+		<Hungarian>Királyi Dragonyos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_LIGHT_INFANTRY</Tag>
@@ -3681,6 +3684,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевская легкая пехота</Russian>
+		<Hungarian>Királyi Könnyűgyalogos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_LINE_INFANTRY</Tag>
@@ -3715,6 +3719,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевская линейная пехота</Russian>
+		<Hungarian>Királyi Sorkatona</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_RUM</Tag>
@@ -3745,6 +3750,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ром</Russian>
+		<Hungarian>Rum</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SAILCLOTH_MAKER</Tag>
@@ -3775,6 +3781,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер раскройки парусины:Мастера раскройки парусины</Russian>
+		<Hungarian>Vitorlakészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SALT</Tag>
@@ -3805,6 +3812,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Соль</Russian>
+		<Hungarian>Só</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SCOUT</Tag>
@@ -3835,6 +3843,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Закаленный разведчик:Закаленные разведчики</Russian>
+		<Hungarian>Tapasztalt Felderítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_EXPERT_SETTLER</Tag>
@@ -3851,6 +3860,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Подготовленный поселенец:Подготовленные поселенцы</Russian>
+		<Hungarian>Felkészült Telepes</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SEALS_HUNTER</Tag>
@@ -3885,6 +3895,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный охотник на тюленей:Опытные охотники на тюленей</Russian>
+		<Hungarian>Tapasztalt Fókavadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SHIP_OF_THE_LINE</Tag>
@@ -3915,6 +3926,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Линейный корабль 3-го ранга:Линейные корабли 3-го ранга</Russian>
+		<Hungarian>Sorhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_SHIP_OF_THE_LINE</Tag>
@@ -3945,6 +3957,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевский линейный корабль 2-го ранга:Королевские линейные корабли 2-го ранга</Russian>
+		<Hungarian>Királyi Sorhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_MAN_O_WAR</Tag>
@@ -3965,6 +3978,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Королевский линейный корабль 1-го ранга:Королевские линейные корабли 1-го ранга</Russian>
+		<Hungarian>Királyi Csatahajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_COLONIAL_MAN_O_WAR</Tag>
@@ -3985,6 +3999,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Колониальный линейный корабль 1-го ранга:Колониальные линейные корабли 1-го ранга</Russian>
+		<Hungarian>Csatahajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SLOOP</Tag>
@@ -4019,6 +4034,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Шлюп:Шлюпы</Russian>
+		<Hungarian>Szlúp</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SCHOONER</Tag>
@@ -4043,6 +4059,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Шхуна:Шхуны</Russian>
+		<Hungarian>Szkúner</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SMALL_COASTAL_SHIP</Tag>
@@ -4072,6 +4089,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Малый прибрежный корабль:Малые прибрежные корабли</Russian>
+		<Hungarian>Kis Partmenti Hajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SMUGGLING_SHIP</Tag>
@@ -4106,6 +4124,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Контрабандистский корабль:Контрабандистские корабли</Russian>
+		<Hungarian>Csempészhajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SPICES</Tag>
