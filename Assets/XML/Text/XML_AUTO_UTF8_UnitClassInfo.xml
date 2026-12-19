@@ -4159,6 +4159,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Специи</Russian>
+		<Hungarian>Fűszer</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SPICE_TRADER</Tag>
@@ -4193,6 +4194,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер приготовления специй:Мастера приготовления специй</Russian>
+		<Hungarian>Fűszerkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_STAGECOACH</Tag>
@@ -4215,6 +4217,7 @@
 		<Italian>Stagecoach:Stagecoaches</Italian>
 		<Spanish>Stagecoach:Stagecoaches</Spanish>
 		<Russian>Дилижанс:Дилижансы</Russian>
+		<Hungarian>Postakocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_STATESMAN</Tag>
@@ -4245,6 +4248,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Маститый политик:Маститые политики</Russian>
+		<Hungarian>Tapasztalt Államférfi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_STONECUTTER</Tag>
@@ -4275,6 +4279,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный каменотес:Опытные каменотесы</Russian>
+		<Hungarian>Tapasztalt Kőfejtő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SUGAR</Tag>
@@ -4305,6 +4310,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Сахар</Russian>
+		<Hungarian>Cukor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_SUGAR_PLANTER</Tag>
@@ -4335,6 +4341,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный сахарный фермер:Опытные сахарные фермеры</Russian>
+		<Hungarian>Tapasztalt Cukortermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TANNER</Tag>
@@ -4365,6 +4372,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер дубильщик:Мастера дубильщики</Russian>
+		<Hungarian>Tímármester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TOBACCO</Tag>
@@ -4399,6 +4407,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Табак</Russian>
+		<Hungarian>Dohány</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TOBACCONIST</Tag>
@@ -4429,6 +4438,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер табачник:Мастера табачники</Russian>
+		<Hungarian>Szivarkészítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TOBACCO_PLANTER</Tag>
@@ -4459,6 +4469,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный плантатор табака:Опытные плантаторы табака</Russian>
+		<Hungarian>Tapasztalt Dohánytermesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TRADE_GOODS</Tag>
@@ -4493,6 +4504,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Мануфактура</Russian>
+		<Hungarian>Dísztárgy</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TRAIN</Tag>
@@ -4511,6 +4523,7 @@
 		<Italian>Carriage:Carriages</Italian>
 		<Spanish>Carriage:Carriages</Spanish>
 		<Russian>Обоз:Обозы</Russian>
+		<Hungarian>Szekérkocsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TRAPPER</Tag>
@@ -4541,6 +4554,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный зверолов:Опытные звероловы</Russian>
+		<Hungarian>Tapasztalt Prémvadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TREASURE</Tag>
@@ -4571,6 +4585,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Сокровище</Russian>
+		<Hungarian>Kincs</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_TREK</Tag>
@@ -4593,6 +4608,7 @@
 		<Italian>Trek:Treks</Italian>
 		<Spanish>Trek:Treks</Spanish>
 		<Russian>Фургон:Фургоны</Russian>
+		<Hungarian>Trekk</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_VETERAN</Tag>
@@ -4623,6 +4639,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Ветеран пехоты:Ветераны пехоты</Russian>
+		<Hungarian>Veterán Gyalogos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_VETERAN_CAVALRY</Tag>
@@ -4653,6 +4670,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Ветеран кавалерист:Ветераны кавалеристы</Russian>
+		<Hungarian>Veterán Lovas</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_VETERAN_DRAGOON</Tag>
@@ -4683,6 +4701,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Ветеран драгун:Ветераны драгуны</Russian>
+		<Hungarian>Veterán Dragonyos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WAGON_TRAIN</Tag>
@@ -4713,6 +4732,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Повозка:Повозки</Russian>
+		<Hungarian>Ekhós Szekér</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WEAVER</Tag>
@@ -4743,6 +4763,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер ткач:Мастера ткачи</Russian>
+		<Hungarian>Takácsmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WEST_INDIAMAN</Tag>
