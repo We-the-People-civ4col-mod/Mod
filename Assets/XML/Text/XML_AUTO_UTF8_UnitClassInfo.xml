@@ -4798,6 +4798,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Корабль Вест-Индской компании:Корабли Вест-Индской компании</Russian>
+		<Hungarian>Indiaman</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ROYAL_TROOP_SHIP</Tag>
@@ -4835,7 +4836,7 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WHALE_BLUBBER</Tag>
-		<English>Whale Fat</English>
+		<English>Blubber</English>
 		<Portuguese>
 			<Text>Gordura de Baleia</Text>
 			<Gender>Female</Gender>
@@ -4862,6 +4863,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Китовый жир</Russian>
+		<Hungarian>Bálnazsír</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WHALE_OIL</Tag>
@@ -4892,6 +4894,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ворвань</Russian>
+		<Hungarian>Bálnaolaj</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WHALE_OIL_COOKER</Tag>
@@ -4926,6 +4929,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер вытопки ворвани:Мастера вытопки ворвани</Russian>
+		<Hungarian>Bálnaolaj Készítő Mester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WHALING_BOAT</Tag>
@@ -4956,6 +4960,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Китобойное судно</Russian>
+		<Hungarian>Bálnavadász Hajó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WINE</Tag>
@@ -4986,6 +4991,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Вино</Russian>
+		<Hungarian>Bor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WINE_MAKER</Tag>
@@ -5020,6 +5026,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мастер винодел:Мастера виноделы</Russian>
+		<Hungarian>Borászmester</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WOLF</Tag>
@@ -5050,6 +5057,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Волк</Russian>
+		<Hungarian>Farkas</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_WOOL</Tag>
@@ -5110,6 +5118,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Шерстяная ткань</Russian>
+		<Hungarian>Gyapjú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_FREED_SLAVE</Tag>
@@ -5144,6 +5153,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Освобожденный раб:Освобожденные рабы</Russian>
+		<Hungarian>Felszabadított Rabszolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_REVOLTING_SLAVE</Tag>
@@ -5178,6 +5188,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мятежный африканский раб:Мятежные африканские рабы</Russian>
+		<Hungarian>Lázadó Afrikai Rabszolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_REVOLTING_NATIVE_SLAVE</Tag>
@@ -5212,6 +5223,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мятежный туземный раб:Мятежные туземные рабы</Russian>
+		<Hungarian>Lázadó Indián Rabszolga</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_REVOLTING_CRIMINAL</Tag>
@@ -5242,6 +5254,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Мятежный каторжник:Мятежные каторжники</Russian>
+		<Hungarian>Lázadó Bűnöző</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_EXPERT_TRADER</Tag>
@@ -5276,6 +5289,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Опытный торговец с индейцами:Опытные торговцы с индейцами</Russian>
+		<Hungarian>Tapasztalt Indián Kereskedő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_HOSTILE_NATIVE</Tag>
@@ -5306,6 +5320,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Враждебные индейцы</Russian>
+		<Hungarian>Ellenséges Indián</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_UNITCLASS_ECCENTRIC_ARCHITECT</Tag>
@@ -5322,5 +5337,6 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Эксцентричный архитектор:Эксцентричные архитекторы</Russian>
+		<Hungarian>Különc Építész</Hungarian>
 	</TEXT>
 </Civ4GameText>
