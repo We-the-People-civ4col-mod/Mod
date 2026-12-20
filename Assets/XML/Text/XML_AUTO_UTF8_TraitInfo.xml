@@ -2803,6 +2803,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Наставник</Russian>
+		<Hungarian>Tanító</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_MERCANTILE</Tag>
@@ -2830,6 +2831,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Торговцы</Russian>
+		<Hungarian>Kapzsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_MICHIEL_DE_RUYTER</Tag>
@@ -2993,6 +2995,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кочевники</Russian>
+		<Hungarian>Nomád</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_PATRIARCH</Tag>
@@ -3003,6 +3006,7 @@
 		<Italian>Patriarch</Italian>
 		<Spanish>Patriarch</Spanish>
 		<Russian>Бесстрашный</Russian>
+		<Hungarian>Pátriárka</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_PATRICK_HENRY</Tag>
@@ -3268,6 +3272,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Первопроходец</Russian>
+		<Hungarian>Úttörő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_POCAHONTAS</Tag>
@@ -3329,6 +3334,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Любознательный</Russian>
+		<Hungarian>Tanuló</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_RAIDERS</Tag>
@@ -3356,6 +3362,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Налетчики</Russian>
+		<Hungarian>Fosztogató</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_RESOURCEFUL</Tag>
@@ -3383,6 +3390,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Находчивый</Russian>
+		<Hungarian>Leleményes</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_ROBERT_LA_SALLE</Tag>
@@ -3563,6 +3571,7 @@
 		<Italian>Seafarers</Italian>
 		<Spanish>Seafarers</Spanish>
 		<Russian>Мореходы</Russian>
+		<Hungarian>Tengerjáró</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_SOPHISTICATED</Tag>
@@ -3590,6 +3599,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Культурный</Russian>
+		<Hungarian>Kifinomult</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_SOR_JUANA</Tag>
@@ -3720,6 +3730,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Толерантные</Russian>
+		<Hungarian>Toleráns</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_TRADER</Tag>
@@ -3747,6 +3758,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Торговец</Russian>
+		<Hungarian>Kereskedő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_UNDEMANDING</Tag>
@@ -3757,6 +3769,7 @@
 		<Italian>Undemanding</Italian>
 		<Spanish>Undemanding</Spanish>
 		<Russian>Нетребовательный</Russian>
+		<Hungarian>Igénytelen</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_VACO_NUNEZ_DE_BALBOA</Tag>
