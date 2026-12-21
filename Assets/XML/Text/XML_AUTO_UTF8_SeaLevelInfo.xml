@@ -9,6 +9,7 @@
 		<Italian>Alto</Italian>
 		<Spanish>Alto</Spanish>
 		<Russian>Высокий</Russian>
+		<Hungarian>Magas</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SEALEVEL_LOW</Tag>
@@ -19,6 +20,7 @@
 		<Italian>Basso</Italian>
 		<Spanish>Bajo</Spanish>
 		<Russian>Низкий</Russian>
+		<Hungarian>Alacsony</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SEALEVEL_MEDIUM</Tag>
@@ -29,5 +31,6 @@
 		<Italian>Medio</Italian>
 		<Spanish>Medio</Spanish>
 		<Russian>Средний</Russian>
+		<Hungarian>Közepes</Hungarian>
 	</TEXT>
 </Civ4GameText>
