@@ -30,6 +30,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Дорога</Russian>
+		<Hungarian>Út</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ROUTE_COUNTRY_ROAD</Tag>
@@ -44,6 +45,7 @@
 		<Italian>Strada di campagna</Italian>
 		<Spanish>Carretera rural</Spanish>
 		<Russian>Гравийная дорога</Russian>
+		<Hungarian>Kavicsos Út</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_ROUTE_PLASTERED_ROAD</Tag>
@@ -58,5 +60,6 @@
 		<Italian>Strada di campagna intonacata</Italian>
 		<Spanish>Carretera rural enlucida</Spanish>
 		<Russian>Вымощенная камнем дорога</Russian>
+		<Hungarian>Kövezett Út</Hungarian>
 	</TEXT>
 </Civ4GameText>
