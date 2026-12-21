@@ -30,6 +30,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Весна</Russian>
+		<Hungarian>Tavasz</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SEASON_SUMMER</Tag>
@@ -61,6 +62,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Лето</Russian>
+		<Hungarian>Nyár</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SEASON_FALL</Tag>
@@ -92,6 +94,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Осень</Russian>
+		<Hungarian>Ősz</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SEASON_WINTER</Tag>
@@ -123,5 +126,6 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Зима</Russian>
+		<Hungarian>Tél</Hungarian>
 	</TEXT>
 </Civ4GameText>
