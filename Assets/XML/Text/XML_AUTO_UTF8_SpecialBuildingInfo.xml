@@ -8,6 +8,7 @@
 		<German>Brauereien</German>
 		<Italian>Beerproduction</Italian>
 		<Spanish>Beerproduction</Spanish>
+		<Hungarian>Sör termelés</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_BELLS</Tag>
@@ -34,6 +35,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Szabadságharang Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_CIGARS</Tag>
@@ -60,6 +62,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Szivar Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_CLOTH</Tag>
@@ -86,6 +89,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Kelme Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_COATS</Tag>
@@ -112,6 +116,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Kabát Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_COLOURED_CLOTH</Tag>
@@ -121,6 +126,7 @@
 		<German>Färbereien</German>
 		<Italian>Dyery</Italian>
 		<Spanish>Dyery</Spanish>
+		<Hungarian>Ruhafestő Üzem</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_CORN</Tag>
@@ -130,6 +136,7 @@
 		<German>Getreidekammer</German>
 		<Italian>Corn</Italian>
 		<Spanish>Corn</Spanish>
+		<Hungarian>Kukoricatároló</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_CROSSES</Tag>
@@ -156,6 +163,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Vallási Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_DEFENSE</Tag>
@@ -176,6 +184,7 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</German>
+		<Hungarian>Erődök</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_DOCK</Tag>
@@ -202,6 +211,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Dokkok</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_EDUCATION</Tag>
@@ -228,6 +238,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Dokkok</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_FURNITURE</Tag>
@@ -237,6 +248,7 @@
 		<German>Möbelherstellung</German>
 		<Italian>Furnitureproduction</Italian>
 		<Spanish>Furnitureproduction</Spanish>
+		<Hungarian>Bútor Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_HAMMERS</Tag>
@@ -263,6 +275,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Ácsoló Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_HEALTH</Tag>
@@ -272,10 +285,11 @@
 		<German>Medizinische Versorgung</German>
 		<Italian>Medical Care</Italian>
 		<Spanish>Medical Care</Spanish>
+		<Hungarian>Lovas Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_HORSES</Tag>
-		<English>Horse Buildings</English>
+		<English>Ranch Buildings</English>
 		
 		<Portuguese>
 			<Text>Estábulos</Text>
@@ -298,6 +312,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Lovas Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_LEATHER</Tag>
@@ -307,6 +322,7 @@
 		<German>Lederproduktion</German>
 		<Italian>Leatherproduction</Italian>
 		<Spanish>Leatherproduction</Spanish>
+		<Hungarian>Bőrgyártó Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_MEAT</Tag>
@@ -325,6 +341,7 @@
 		<German>Schlachtereien</German>
 		<Italian>Slaughtery</Italian>
 		<Spanish>Slaughtery</Spanish>
+		<Hungarian>Hentes Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_MILL</Tag>
@@ -334,6 +351,7 @@
 		<German>Mühle</German>
 		<Italian>Mill</Italian>
 		<Spanish>Mill</Spanish>
+		<Hungarian>Malom</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_MUSKETS</Tag>
@@ -360,6 +378,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Fegyvergyártó Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_PRINT</Tag>
@@ -369,10 +388,11 @@
 		<German>Druckereien</German>
 		<Italian>Edifici per la stampa</Italian>
 		<Spanish>Imprentas</Spanish>
+		<Hungarian>Nyomdák</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_RUM</Tag>
-		<English>Rum Buildings</English>
+		<English>Distilleries</English>
 		
 		<Portuguese>
 			<Text>Destilarias</Text>
@@ -395,6 +415,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Rumkészítő Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_SPICES</Tag>
@@ -404,6 +425,7 @@
 		<German>Gewürzhandel</German>
 		<Italian>Spicetrading</Italian>
 		<Spanish>Spicetrading</Spanish>
+		<Hungarian>Fűszergyártó Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_TAVERN</Tag>
@@ -413,10 +435,11 @@
 		<German>Taverne</German>
 		<Italian>Tavern</Italian>
 		<Spanish>Tavern</Spanish>
+		<Hungarian>Kocsma</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_TOOLS</Tag>
-		<English>Tools Buildings</English>
+		<English>Smithy Buildings</English>
 		
 		<Portuguese>
 			<Text>Oficinas de ferramentas</Text>
@@ -439,15 +462,17 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Szerszámgyártó Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_TRADE</Tag>
-		<English>Trade</English>
+		<English>Commerce</English>
 		<Portuguese>Comércio</Portuguese>
 		<French>Commerce</French>
 		<German>Handel</German>
 		<Italian>Trade</Italian>
 		<Spanish>Trade</Spanish>
+		<Hungarian>Kereskedő Épületek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_TRAIN_STATION</Tag>
@@ -457,6 +482,7 @@
 		<German>Postreiter- und Pferdewechselstation</German>
 		<Italian>Waystation</Italian>
 		<Spanish>Waystation</Spanish>
+		<Hungarian>Pihenőállomás</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_WALLS</Tag>
@@ -483,6 +509,7 @@
 			<Gender>Female</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Erődítmények</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_WAREHOUSE</Tag>
@@ -509,6 +536,7 @@
 			<Gender>Male</Gender>
 			<Plural>0:1</Plural>
 		</Spanish>
+		<Hungarian>Raktárak</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_WELL</Tag>
@@ -518,23 +546,26 @@
 		<German>Brunnen</German>
 		<Italian>Water Well</Italian>
 		<Spanish>Water Well</Spanish>
+		<Hungarian>Vízimalom</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_WHALE_OIL</Tag>
-		<English>Train Oil Production</English>
+		<English>Whale Oil Rendering</English>
 		<Portuguese>Produção de óleo de baleia</Portuguese>
 		<French>Production d'Huile de baleine</French>
 		<German>Walfettverarbeitung</German>
 		<Italian>Whaleoilproduction</Italian>
 		<Spanish>Whaleoilproduction</Spanish>
+		<Hungarian>Bálnaolaj Termelés</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_SPECIALBUILDING_WINE</Tag>
-		<English>Wine Production</English>
+		<English>Winery</English>
 		<Portuguese>Adegas</Portuguese>
 		<French>Production de Vin</French>
 		<German>Kellereien</German>
 		<Italian>Wineproduction</Italian>
 		<Spanish>Wineproduction</Spanish>
+		<Hungarian>Bortermelés</Hungarian>
 	</TEXT>
 </Civ4GameText>
