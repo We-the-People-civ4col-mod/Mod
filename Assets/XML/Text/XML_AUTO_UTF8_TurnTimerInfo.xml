@@ -29,6 +29,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Villámgyors</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TURNTIMER_FAST</Tag>
@@ -59,6 +60,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Gyors</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TURNTIMER_MEDIUM</Tag>
@@ -89,6 +91,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Közepes</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TURNTIMER_SLOW</Tag>
@@ -119,6 +122,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Lassú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TURNTIMER_SNAIL</Tag>
@@ -149,6 +153,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Csigalassú</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TURNTIMER_STATIC</Tag>
@@ -180,4 +185,5 @@
 			<Plural>0</Plural>
 		</Spanish>
 	</TEXT>
+		<Hungarian>Statikus</Hungarian>
 </Civ4GameText>

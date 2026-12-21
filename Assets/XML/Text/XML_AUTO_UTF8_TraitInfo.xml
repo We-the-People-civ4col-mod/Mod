@@ -43,6 +43,7 @@
 		<Italian>Amministrativo</Italian>
 		<Spanish>Administrativo</Spanish>
 		<Russian>Администратор</Russian>
+		<Hungarian>Adminisztratív</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_ADMIRAL</Tag>
@@ -53,6 +54,7 @@
 		<Italian>Experienced Admiral</Italian>
 		<Spanish>Experienced Admiral</Spanish>
 		<Russian>Опытный Адмирал (от лидера)</Russian>
+		<Hungarian>Tapasztalt Admirális</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_AGRICULTURAL</Tag>
@@ -63,6 +65,7 @@
 		<Italian>Agricultural</Italian>
 		<Spanish>Agricultural</Spanish>
 		<Russian>Земледельцы</Russian>
+		<Hungarian>Mezőgazdasági</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_ALEXANDER_HAMILTON</Tag>
@@ -370,6 +373,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Эдвард Тич "Черная борода"</Russian>
+		<Hungarian>Feketeszakáll</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CAPITALIST</Tag>
@@ -397,6 +401,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Капиталист</Russian>
+		<Hungarian>Kapitalista</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CHARISMATIC</Tag>
@@ -428,6 +433,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Харизматичный</Russian>
+		<Hungarian>Karizmatikus</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CHARLES_CARROLL</Tag>
@@ -496,6 +502,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Вождь Поухатан</Russian>
+		<Hungarian>Póhatán Főnök</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CITYBUILDER</Tag>
@@ -523,6 +530,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Зажиточный</Russian>
+		<Hungarian>Virágzó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CLIMBER</Tag>
@@ -550,6 +558,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Скалолаз</Russian>
+		<Hungarian>Sziklamászó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_COASTALWARRIORS</Tag>
@@ -577,6 +586,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Прибрежные воины</Russian>
+		<Hungarian>Tengerparti Harcos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_COMTE_DE_VERGENNES</Tag>
@@ -638,6 +648,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Конкистадоры</Russian>
+		<Hungarian>Konkvisztádor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_COOPERATIVE</Tag>
@@ -665,6 +676,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Общительные</Russian>
+		<Hungarian>Együttműködő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_CYRUS_MCCORMICK</Tag>
@@ -726,6 +738,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Решительный</Russian>
+		<Hungarian>Határozott</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_DE_GRASSE</Tag>
@@ -783,6 +796,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Дисциплинированный</Russian>
+		<Hungarian>Fegyelmezett</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_DOM_PEDRO_I</Tag>
@@ -878,6 +892,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Предприимчивый</Russian>
+		<Hungarian>Fegyelmezett</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_ETHAN_ALLEN</Tag>
@@ -922,6 +937,7 @@
 		<Italian>Espansivo</Italian>
 		<Spanish>Expansivo</Spanish>
 		<Russian>Несдержанный</Russian>
+		<Hungarian>Terjeszkedő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_EXPLORERS</Tag>
@@ -941,6 +957,7 @@
 		<Italian>Explorers</Italian>
 		<Spanish>Explorers</Spanish>
 		<Russian>Исследователи</Russian>
+		<Hungarian>Felfedező</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_FARMERS</Tag>
@@ -968,6 +985,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Фермеры</Russian>
+		<Hungarian>Földműves</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_FERDINAND_MAGELLAN</Tag>
@@ -1029,6 +1047,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Лесные воины</Russian>
+		<Hungarian>Erdei Harcos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_FRANCISCO_DE_CORONADO</Tag>
@@ -1311,6 +1330,7 @@
 		<Italian>Gatherer</Italian>
 		<Spanish>Gatherer</Spanish>
 		<Russian>Собиратель</Russian>
+		<Hungarian>Gyűjtögető</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_GENERAL</Tag>
@@ -1330,6 +1350,7 @@
 		<Italian>Esperto Generale</Italian>
 		<Spanish>Experimentado General</Spanish>
 		<Russian>Опытный Генерал (от лидера)</Russian>
+		<Hungarian>Tapasztalt Tábornok</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_GEORGE_FOX</Tag>
@@ -1867,6 +1888,7 @@
 			<Plural>1</Plural>
 		</Spanish>
 		<Russian>Охотники</Russian>
+		<Hungarian>Vadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_IMPERIALIST</Tag>
@@ -1877,6 +1899,7 @@
 		<Italian>Imperialist</Italian>
 		<Spanish>Imperialist</Spanish>
 		<Russian>Империалисты</Russian>
+		<Hungarian>Imperialista</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_INDUSTRIOUS</Tag>
@@ -1908,6 +1931,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Трудолюбивый</Russian>
+		<Hungarian>Ipari</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_JACQUES_CARTIER</Tag>
@@ -2683,6 +2707,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Мятежный лидер</Russian>
+		<Hungarian>Lázadó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_LORD_BALTIMORE</Tag>
@@ -2778,6 +2803,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Наставник</Russian>
+		<Hungarian>Tanító</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_MERCANTILE</Tag>
@@ -2805,6 +2831,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Торговцы</Russian>
+		<Hungarian>Kapzsi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_MICHIEL_DE_RUYTER</Tag>
@@ -2968,6 +2995,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кочевники</Russian>
+		<Hungarian>Nomád</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_PATRIARCH</Tag>
@@ -2978,6 +3006,7 @@
 		<Italian>Patriarch</Italian>
 		<Spanish>Patriarch</Spanish>
 		<Russian>Бесстрашный</Russian>
+		<Hungarian>Pátriárka</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_PATRICK_HENRY</Tag>
@@ -3243,6 +3272,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Первопроходец</Russian>
+		<Hungarian>Úttörő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_POCAHONTAS</Tag>
@@ -3304,6 +3334,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Любознательный</Russian>
+		<Hungarian>Tanuló</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_RAIDERS</Tag>
@@ -3331,6 +3362,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Налетчики</Russian>
+		<Hungarian>Fosztogató</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_RESOURCEFUL</Tag>
@@ -3358,6 +3390,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Находчивый</Russian>
+		<Hungarian>Leleményes</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_ROBERT_LA_SALLE</Tag>
@@ -3538,6 +3571,7 @@
 		<Italian>Seafarers</Italian>
 		<Spanish>Seafarers</Spanish>
 		<Russian>Мореходы</Russian>
+		<Hungarian>Tengerjáró</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_SOPHISTICATED</Tag>
@@ -3565,6 +3599,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Культурный</Russian>
+		<Hungarian>Kifinomult</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_SOR_JUANA</Tag>
@@ -3695,6 +3730,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Толерантные</Russian>
+		<Hungarian>Toleráns</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_TRADER</Tag>
@@ -3722,6 +3758,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Торговец</Russian>
+		<Hungarian>Kereskedő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_UNDEMANDING</Tag>
@@ -3732,6 +3769,7 @@
 		<Italian>Undemanding</Italian>
 		<Spanish>Undemanding</Spanish>
 		<Russian>Нетребовательный</Russian>
+		<Hungarian>Igénytelen</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_TRAIT_VACO_NUNEZ_DE_BALBOA</Tag>
