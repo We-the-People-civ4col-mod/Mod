@@ -30,6 +30,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Энергичный пловец</Russian>
+		<Hungarian>Jó Úszó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_ARTILLERY</Tag>
@@ -60,6 +61,7 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Tüzér</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BAYONET</Tag>
@@ -79,6 +81,7 @@
 		<Italian>Bayonet</Italian>
 		<Spanish>Bayonet</Spanish>
 		<Russian>В штыки!</Russian>
+		<Hungarian>Bajonett</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BOMBI</Tag>
@@ -106,6 +109,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Взрывчатка I</Russian>
+		<Hungarian>Robbantó I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BOMBII</Tag>
@@ -133,6 +137,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Взрывчатка II</Russian>
+		<Hungarian>Robbantó II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BOMBIII</Tag>
@@ -160,10 +165,11 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Взрывчатка III</Russian>
+		<Hungarian>Robbantó III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BRAVE</Tag>
-		<English>Native</English>
+		<English>Warrior</English>
 		
 		<Portuguese>
 			<Text>Nativo</Text>
@@ -190,6 +196,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Indián</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BROADSIDE</Tag>
@@ -209,6 +216,7 @@
 		<Italian>Broadside</Italian>
 		<Spanish>Broadside</Spanish>
 		<Russian>Бортовой залп</Russian>
+		<Hungarian>Sortűz</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CANNISTER_SHOT</Tag>
@@ -236,6 +244,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Картечь I</Russian>
+		<Hungarian>Repesz I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CANNISTER_SHOTII</Tag>
@@ -263,6 +272,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Картечь II</Russian>
+		<Hungarian>Repesz II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CANNISTER_SHOTIII</Tag>
@@ -290,6 +300,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Картечь III</Russian>
+		<Hungarian>Repesz III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_EVENT_CARGOSPACE</Tag>
@@ -297,6 +308,7 @@
 		<Portuguese>Atualização do Construtor Naval (Evento)</Portuguese>
 		<French>Amélioration du charpentier de marine (Event)</French>
 		<Russian>Искусный корабел (Событие)</Russian>
+		<Hungarian>Hajóépítő Fejlesztése (Esemény)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CHARGE</Tag>
@@ -328,6 +340,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>В атаку!</Russian>
+		<Hungarian>Roham</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_DISCOVERER</Tag>
@@ -338,6 +351,7 @@
 		<Italian>Great Discoverer</Italian>
 		<Spanish>Great Discoverer</Spanish>
 		<Russian>Великий исследователь</Russian>
+		<Hungarian>Roham</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_DRAGOON</Tag>
@@ -368,6 +382,7 @@
 			<Gender>Male</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Dragonyos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_DRILL_SERGEANT</Tag>
@@ -399,6 +414,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Опытный боец</Russian>
+		<Hungarian>Kiképzőtiszt</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_EXPLORER1</Tag>
@@ -426,6 +442,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Исследователь I</Russian>
+		<Hungarian>Felfedező I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_EXPLORER2</Tag>
@@ -453,6 +470,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Исследователь II</Russian>
+		<Hungarian>Felfedező II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_EXPLORER3</Tag>
@@ -480,6 +498,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Исследователь III</Russian>
+		<Hungarian>Felfedező III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_FEINT</Tag>
@@ -511,6 +530,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кавалерийские маневры I</Russian>
+		<Hungarian>Színlelt Támadás I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_FEINT2</Tag>
@@ -542,6 +562,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Кавалерийские маневры II</Russian>
+		<Hungarian>Színlelt Támadás II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_FORCED_MARCH1</Tag>
@@ -569,6 +590,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Марш-бросок I</Russian>
+		<Hungarian>Erőltetett Menet I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_FORCED_MARCH2</Tag>
@@ -596,6 +618,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Марш-бросок II</Russian>
+		<Hungarian>Erőltetett Menet II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_FORMATION</Tag>
@@ -627,6 +650,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Бесстрашный</Russian>
+		<Hungarian>Rettenthetetlen</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_GRENADIER1</Tag>
@@ -654,6 +678,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ближний бой I</Russian>
+		<Hungarian>Közelharc I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_GRENADIER2</Tag>
@@ -681,6 +706,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ближний бой II</Russian>
+		<Hungarian>Közelharc II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_GRENADIER3</Tag>
@@ -708,6 +734,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ближний бой III</Russian>
+		<Hungarian>Közelharc III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_GUARD</Tag>
@@ -739,6 +766,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Защитник</Russian>
+		<Hungarian>Őr</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_HEAVY_CAVALRY</Tag>
@@ -774,6 +802,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Страж Родины I</Russian>
+		<Hungarian>Területvédő I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_HOMELAND_GUARD2</Tag>
@@ -805,6 +834,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Страж Родины II</Russian>
+		<Hungarian>Területvédő II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_HOMELAND_GUARD3</Tag>
@@ -836,6 +866,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Страж Родины III</Russian>
+		<Hungarian>Területvédő III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_HUNTER1</Tag>
@@ -867,6 +898,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Охотник на диких животных I</Russian>
+		<Hungarian>Vadász I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_HUNTER2</Tag>
@@ -898,6 +930,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Охотник на диких животных II</Russian>
+		<Hungarian>Vadász II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_INFANTRY</Tag>
@@ -929,6 +962,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пехотинец</Russian>
+		<Hungarian>Gyalogos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LEADER</Tag>
@@ -939,6 +973,7 @@
 		<Italian>Condotto da un Grande Generale</Italian>
 		<Spanish>Al mando de un Gran general</Spanish>
 		<Russian>Под командованием Великого Генерала</Russian>
+		<Hungarian>Nagy Tábornok Vezető</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LEADER2</Tag>
@@ -949,6 +984,7 @@
 		<Italian>Condotto da un Grande Admirale</Italian>
 		<Spanish>Al mando de un Gran Admiral</Spanish>
 		<Russian>Под командованием Великого Адмирала</Russian>
+		<Hungarian>Nagy Admirális Vezető</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LEADERSHIP</Tag>
@@ -959,6 +995,7 @@
 		<Italian>Comando</Italian>
 		<Spanish>Liderazgo</Spanish>
 		<Russian>Лидерство</Russian>
+		<Hungarian>Hadvezér</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LEADERSHIP2</Tag>
@@ -969,6 +1006,7 @@
 		<Italian>Comando II</Italian>
 		<Spanish>Liderazgo II</Spanish>
 		<Russian>Лидерство II</Russian>
+		<Hungarian>Hadvezér II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LIGHT_INFANTRY</Tag>
@@ -999,6 +1037,7 @@
 			<Gender>Female</Gender>
 			<Plural>0</Plural>
 		</Spanish>
+		<Hungarian>Könnyűgyalogos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LOOTER</Tag>
@@ -1009,6 +1048,7 @@
 		<Italian>Saccheggiatore</Italian>
 		<Spanish>Saqueo</Spanish>
 		<Russian>Мародер</Russian>
+		<Hungarian>Fosztogató</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MINUTEMAN1</Tag>
@@ -1036,6 +1076,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Народный ополченец I</Russian>
+		<Hungarian>Honvéd I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MINUTEMAN2</Tag>
@@ -1063,6 +1104,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Народный ополченец II</Russian>
+		<Hungarian>Honvéd II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MINUTEMAN3</Tag>
@@ -1090,6 +1132,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Народный ополченец III</Russian>
+		<Hungarian>Honvéd III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MOBILITY1</Tag>
@@ -1121,6 +1164,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Маневренность I</Russian>
+		<Hungarian>Mozgékonyság I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MOBILITY2</Tag>
@@ -1152,6 +1196,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Маневренность II</Russian>
+		<Hungarian>Mozgékonyság II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MOUNTAINEER1</Tag>
@@ -1179,6 +1224,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Горный стрелок I</Russian>
+		<Hungarian>Hegymászó I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MOUNTAINEER2</Tag>
@@ -1206,6 +1252,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Горный стрелок II</Russian>
+		<Hungarian>Hegymászó II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_MOUNTAINEER3</Tag>
@@ -1233,6 +1280,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Горный стрелок III</Russian>
+		<Hungarian>Hegymászó III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NAVAL_TRADE1</Tag>
@@ -1243,6 +1291,7 @@
 		<Italian>Nave mercantile I</Italian>
 		<Spanish>Buque mercante I</Spanish>
 		<Russian>Торговое судно I</Russian>
+		<Hungarian>Áruszállító I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NAVAL_TRADE2</Tag>
@@ -1253,6 +1302,7 @@
 		<Italian>Nave mercantile II</Italian>
 		<Spanish>Buque mercante II</Spanish>
 		<Russian>Торговое судно II</Russian>
+		<Hungarian>Áruszállító II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NAVIGATION1</Tag>
@@ -1284,6 +1334,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Навигация I</Russian>
+		<Hungarian>Navigáció I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NAVIGATION2</Tag>
@@ -1315,6 +1366,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Навигация II</Russian>
+		<Hungarian>Navigáció II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NAVIGATION3</Tag>
@@ -1342,6 +1394,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Навигация III</Russian>
+		<Hungarian>Navigáció III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_PIRACY1</Tag>
@@ -1373,6 +1426,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиратство I</Russian>
+		<Hungarian>Kalózkodás I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_PIRACY2</Tag>
@@ -1404,6 +1458,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиратство II</Russian>
+		<Hungarian>Kalózkodás II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_PIRACY3</Tag>
@@ -1435,6 +1490,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Пиратство III</Russian>
+		<Hungarian>Kalózkodás III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_RANGER1</Tag>
