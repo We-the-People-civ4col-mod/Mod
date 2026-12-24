@@ -1518,6 +1518,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Егерь I</Russian>
+		<Hungarian>Erdőjáró I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_RANGER2</Tag>
@@ -1545,6 +1546,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Егерь II</Russian>
+		<Hungarian>Erdőjáró II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_RANGER3</Tag>
@@ -1572,6 +1574,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Егерь III</Russian>
+		<Hungarian>Erdőjáró III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_RELIEF_BATTALION</Tag>
@@ -1582,6 +1585,7 @@
 		<Italian>Relief Battalion</Italian>
 		<Spanish>Relief Battalion</Spanish>
 		<Russian>Резервный батальон</Russian>
+		<Hungarian>Kisegítő Zászlóalj</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING1</Tag>
@@ -1592,6 +1596,7 @@
 		<Italian>Guerra Marittima I</Italian>
 		<Spanish>Guerra Naval I</Spanish>
 		<Russian>Военно-морские маневры I</Russian>
+		<Hungarian>Tengeri Hadviselés I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING2</Tag>
@@ -1602,6 +1607,7 @@
 		<Italian>Guerra Marittima II</Italian>
 		<Spanish>Guerra Naval II</Spanish>
 		<Russian>Военно-морские маневры II</Russian>
+		<Hungarian>Tengeri Hadviselés II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING3</Tag>
@@ -1612,6 +1618,7 @@
 		<Italian>Guerra Marittima III</Italian>
 		<Spanish>Guerra Naval III</Spanish>
 		<Russian>Военно-морские маневры III</Russian>
+		<Hungarian>Tengeri Hadviselés III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING4</Tag>
@@ -1622,6 +1629,7 @@
 		<Italian>Guerra Marittima IV</Italian>
 		<Spanish>Guerra Naval IV</Spanish>
 		<Russian>Военно-морские маневры IV</Russian>
+		<Hungarian>Tengeri Hadviselés IV</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING5</Tag>
@@ -1632,6 +1640,7 @@
 		<Italian>Guerra Marittima V</Italian>
 		<Spanish>Guerra Naval V</Spanish>
 		<Russian>Военно-морские маневры V</Russian>
+		<Hungarian>Tengeri Hadviselés V</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SAILING6</Tag>
@@ -1642,6 +1651,7 @@
 		<Italian>Guerra Marittima VI</Italian>
 		<Spanish>Guerra Naval VI</Spanish>
 		<Russian>Военно-морские маневры VI</Russian>
+		<Hungarian>Tengeri Hadviselés VI</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LARGE_RIVER_SAILING</Tag>
@@ -1652,6 +1662,7 @@
 		<Italian>Fiume Veloce</Italian>
 		<Spanish>Río Swift</Spanish>
 		<Russian>Речной моряк</Russian>
+		<Hungarian>Folyami Hajózás</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LARGE_RIVER_SCOUT</Tag>
@@ -1661,16 +1672,18 @@
 		<German>Flußscout</German>
 		<Italian>Attraversamento del fiume</Italian>
 		<Spanish>Cruce del río</Spanish>
+		<Hungarian>Folyami Felderítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LARGE_RIVER_RAIDER</Tag>
-		<English>River Fighter</English>
+		<English>River Raider</English>
 		<Portuguese>Lutador do Rio</Portuguese>
 		<French>Chasseur de rivière</French>
 		<German>Flußkämpfer</German>
 		<Italian>Combattente del fiume</Italian>
 		<Spanish>Luchador de río</Spanish>
 		<Russian>Речной боец</Russian>
+		<Hungarian>Folyami Harcos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SEA_EXPLORER</Tag>
@@ -1681,6 +1694,7 @@
 		<Italian>Sea Explorer</Italian>
 		<Spanish>Sea Explorer</Spanish>
 		<Russian>Исследователь морей</Russian>
+		<Hungarian>Tengeri Felderítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SEEHUNTER1</Tag>
@@ -1712,6 +1726,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Морской охотник I</Russian>
+		<Hungarian>Nyílttengeri Halász I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SEEHUNTER2</Tag>
@@ -1743,6 +1758,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Морской охотник II</Russian>
+		<Hungarian>Nyílttengeri Halász II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SHIP_CARPENTER1</Tag>
@@ -1753,6 +1769,7 @@
 		<Italian>Ship Carpenter I</Italian>
 		<Spanish>Ship Carpenter I</Spanish>
 		<Russian>Корабельный плотник I</Russian>
+		<Hungarian>Hajóács I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SHIP_CARPENTER2</Tag>
@@ -1763,6 +1780,7 @@
 		<Italian>Ship Carpenter II</Italian>
 		<Spanish>Ship Carpenter II</Spanish>
 		<Russian>Корабельный плотник II</Russian>
+		<Hungarian>Hajóács II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SIEGE</Tag>
@@ -1794,6 +1812,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Осадные орудия</Russian>
+		<Hungarian>Ostromfegyverek</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SKIRMISHER1</Tag>
@@ -1821,6 +1840,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Партизан I</Russian>
+		<Hungarian>Rajtaütés I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SKIRMISHER2</Tag>
@@ -1848,6 +1868,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Партизан II</Russian>
+		<Hungarian>Rajtaütés II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SKIRMISHER3</Tag>
@@ -1875,6 +1896,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Партизан III</Russian>
+		<Hungarian>Rajtaütés III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SOLID_SHOTI</Tag>
@@ -1902,6 +1924,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Осадный канонир I</Russian>
+		<Hungarian>Faltörő I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SOLID_SHOTII</Tag>
@@ -1929,6 +1952,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Осадный канонир II</Russian>
+		<Hungarian>Faltörő II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SOLID_SHOTIII</Tag>
@@ -1956,6 +1980,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Осадный канонир III</Russian>
+		<Hungarian>Faltörő III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_STORM_ATTACK1</Tag>
@@ -1983,6 +2008,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Свирепый штурм I</Russian>
+		<Hungarian>Letámadás I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_STORM_ATTACK2</Tag>
@@ -2010,6 +2036,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Свирепый штурм II</Russian>
+		<Hungarian>Letámadás II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_STORM_ATTACK3</Tag>
@@ -2037,6 +2064,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Свирепый штурм III</Russian>
+		<Hungarian>Letámadás III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SURGEON1</Tag>
@@ -2064,6 +2092,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Военный врач I</Russian>
+		<Hungarian>Felcser I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SURGEON2</Tag>
@@ -2091,6 +2120,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Военный врач II</Russian>
+		<Hungarian>Felcser II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SURGEON3</Tag>
@@ -2118,6 +2148,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Военный врач III</Russian>
+		<Hungarian>Felcser III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SWAMP_FOX1</Tag>
@@ -2145,6 +2176,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Болотный лис I</Russian>
+		<Hungarian>Mocsárjáró I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SWAMP_FOX2</Tag>
@@ -2172,6 +2204,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Болотный лис II</Russian>
+		<Hungarian>Mocsárjáró II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SWAMP_FOX3</Tag>
@@ -2199,6 +2232,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Болотный лис III</Russian>
+		<Hungarian>Mocsárjáró III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN1</Tag>
@@ -2226,6 +2260,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран I</Russian>
+		<Hungarian>Veterán I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN2</Tag>
@@ -2253,6 +2288,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран II</Russian>
+		<Hungarian>Veterán II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN3</Tag>
@@ -2280,6 +2316,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран III</Russian>
+		<Hungarian>Veterán III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN4</Tag>
@@ -2307,6 +2344,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран IV</Russian>
+		<Hungarian>Veterán IV</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN5</Tag>
@@ -2334,6 +2372,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран V</Russian>
+		<Hungarian>Veterán V</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_VETERAN6</Tag>
@@ -2361,6 +2400,7 @@
 			<Plural>0</Plural>
 		</Spanish>
 		<Russian>Ветеран VI</Russian>
+		<Hungarian>Veterán VI</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_TOWN_GUARD</Tag>
@@ -2370,6 +2410,7 @@
 		<German>Stadtverteidigung</German>
 		<Italian>Town Defense</Italian>
 		<Spanish>Town Defense</Spanish>
+		<Hungarian>Városvédő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_HUNTER_1</Tag>
@@ -2378,6 +2419,7 @@
 		<French>Chasseur d'esclave I</French>
 		<German>Sklavenjäger I</German>
 		<Russian>Охотник за рабами I</Russian>
+		<Hungarian>Rabszolgavadász I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_HUNTER_2</Tag>
@@ -2386,6 +2428,7 @@
 		<French>Chasseur d'esclave II</French>
 		<German>Sklavenjäger II</German>
 		<Russian>Охотник за рабами II</Russian>
+		<Hungarian>Rabszolgavadász II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_HUNTER_3</Tag>
@@ -2394,6 +2437,7 @@
 		<French>Chasseur d'esclave III</French>
 		<German>Sklavenjäger III</German>
 		<Russian>Охотник за рабами III</Russian>
+		<Hungarian>Rabszolgavadász III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_MASTER_1</Tag>
@@ -2402,6 +2446,7 @@
 		<French>Maitre des esclaves I</French>
 		<German>Sklavenaufseher I</German>
 		<Russian>Надсмотрщик I</Russian>
+		<Hungarian>Rabszolgafelügyelő I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_MASTER_2</Tag>
@@ -2410,6 +2455,7 @@
 		<French>Maitre des esclaves II</French>
 		<German>Sklavenaufseher II</German>
 		<Russian>Надсмотрщик II</Russian>
+		<Hungarian>Rabszolgafelügyelő II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_SLAVE_MASTER_3</Tag>
@@ -2418,6 +2464,7 @@
 		<French>Maitre des esclaves III</French>
 		<German>Sklavenaufseher III</German>
 		<Russian>Надсмотрщик III</Russian>
+		<Hungarian>Rabszolgafelügyelő III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LAW_KEEPER_1</Tag>
@@ -2426,6 +2473,7 @@
 		<French>Forces de l'ordre I</French>
 		<German>Gesetzeshüter I</German>
 		<Russian>Блюститель закона I</Russian>
+		<Hungarian>Törvényőrző I</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LAW_KEEPER_2</Tag>
@@ -2434,6 +2482,7 @@
 		<French>Forces de l'ordre II</French>
 		<German>Gesetzeshüter II</German>
 		<Russian>Блюститель закона II</Russian>
+		<Hungarian>Törvényőrző II</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_LAW_KEEPER_3</Tag>
@@ -2442,6 +2491,7 @@
 		<French>Forces de l'ordre III</French>
 		<German>Gesetzeshüter III</German>
 		<Russian>Блюститель закона III</Russian>
+		<Hungarian>Törvényőrző III</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_BRAVE_LIEUTENANT</Tag>
@@ -2450,6 +2500,7 @@
 		<French>Mené par un lieutenant hardi</French>
 		<German>Befehligt durch Mutigen Leutnant</German>
 		<Russian>Под началом Храброго лейтенанта</Russian>
+		<Hungarian>Bátor Hadnagy Vezető</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_CAPABLE_CAPTAIN</Tag>
@@ -2458,6 +2509,7 @@
 		<French>Commandé par un capitaine capable</French>
 		<German>Angeführt von fähigem Kapitän</German>
 		<Russian>Под началом Умелого капитана</Russian>
+		<Hungarian>Remek Kapitány Vezető</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_LEAKING_HULL</Tag>
@@ -2466,6 +2518,7 @@
 		<French>(Négative) Voie d'eau</French>
 		<German>(Negativ) Undichter Rumpf</German>
 		<Russian>(Недостаток) Пробоина в корпусе</Russian>
+		<Hungarian>(Negatív) Lék</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_TORN_SAILS</Tag>
@@ -2474,14 +2527,16 @@
 		<French>(Négative) Voiles déchirée</French>
 		<German>(Negativ) Gerissene Segel</German>
 		<Russian>(Недостаток) Порванный парус</Russian>
+		<Hungarian>(Negatív) Szakadt Vitorla</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_BROKEN_CANNONS</Tag>
-		<English>(Negative) Broken Cannons</English>
+		<English>(Negative) Damaged Cannons</English>
 		<Portuguese>(Negativo) Canhões Quebrados</Portuguese>
 		<French>(Négative) Canons brisés</French>
 		<German>(Negativ) Zerbrochene Kannonen</German>
 		<Russian>(Недостаток) Сломанные пушки</Russian>
+		<Hungarian>(Negatív) Elromlott Ágyúk</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_INFECTED_WOUNDS</Tag>
@@ -2490,6 +2545,7 @@
 		<French>(Négative) Blessure infectée</French>
 		<German>(Negativ) Infizierte Wunden</German>
 		<Russian>(Недостаток) Зараженные раны</Russian>
+		<Hungarian>(Negatív) Fertőzött Seb</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_WOUNDED_HORSES</Tag>
@@ -2498,6 +2554,7 @@
 		<French>(Négative) Chevaux blessés</French>
 		<German>(Negativ) Verletzte Pferde</German>
 		<Russian>(Недостаток) Раненые лошади</Russian>
+		<Hungarian>(Negatív) Sérült Lovak</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_BROKEN_BLADES</Tag>
@@ -2506,13 +2563,15 @@
 		<French>(Négative) Lames brisées</French>
 		<German>(Negativ) Zerbrochene Klingen</German>
 		<Russian>(Недостаток) Сломанные клинки</Russian>
+		<Hungarian>(Negatív) Törött Kard</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROMOTION_NEGATIVE_BROKEN_GUNS</Tag>
-		<English>(Negative) Broken Guns</English>
+		<English>(Negative) Damaged Guns</English>
 		<Portuguese>(Negativo) Armas Quebradas</Portuguese>
 		<French>(Négative) Fusils brisés</French>
 		<German>(Negativ) Zerbrochene Gewehre</German>
 		<Russian>(Недостаток) Сломанные ружья</Russian>
+		<Hungarian>(Negatív) Elromlott Puska</Hungarian>
 	</TEXT>
 </Civ4GameText>
