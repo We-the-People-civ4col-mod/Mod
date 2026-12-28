@@ -2323,6 +2323,7 @@
 		<German>Die raue Wildnis Amerikas verlangte nach hartgesottenen Kolonisten. Weite Waldflächen und Dschungel mussten gelichtet und schier endlose Sandmeere durchkreuzt werden. Und dabei mussten die Abenteurer ein Wetter erdulden, das wie ein betrunkenes Pendel zwischen feurig heiß und eisig kalt wechselte. Viele Neuankömmlinge waren auf diese Bedingungen nicht vorbereitet, und so wurden ganze Kolonien innerhalb weniger Jahre nach ihrer Gründung ausgelöscht. Doch die Überlebenden konnten sich das neue Land so formen, wie sie es wollten. Die Holzindustrie explodierte aufgrund der Abholzung scheinbar endloser Wälder. Die Sandmeere hielten reichhaltige Mineralien, Gold und Silber bereit. Es ist nur denen zu verdanken, die willensstark und tapfer genug waren, den Elementen zu trotzen, daß die Beute dieser Neuen Welt genutzt werden konnte: den Pionieren.</German>
 		<Italian>La natura dura e selvaggia delle Americhe aveva bisogno di coloni davvero resistenti. Era necessario ripulire ampie distese di foresta e superare infiniti mari di sabbia. Per tutto il tempo un avventuriero doveva sopportare condizioni meteorologiche che potevano variare come un pendolo impazzito dal freddo glaciale al caldo infernale. Molti dei nuovi arrivati non erano preparati alla difficoltà che li aspettavano e intere colonie vennero annientate entro pochi anni dalla loro fondazione. Ma coloro che sopravvissero furono in grado di dare a questa terra la forma che desideravano. L'industria del legname fiorì, mentre venivano abbattute foreste apparentemente interminabili. I mari di sabbia erano ricchi di minerale, oro e argento. Ma solo quelli pronti e in grado di affrontare la forza della natura, i pionieri, sarebbero stati in grado di raccogliere i frutti di questo Nuovo Mondo.</Italian>
 		<Spanish>Las duras extensiones inexploradas de las Américas necesitaban de un gran contingente de Colonos. Se tenían que despejar grandes franjas de bosques y selvas y se debían cruzar vastos mares de arena. Y a todo ello el aventurero tenía que soportar un clima que podía oscilar de tórrido a gélido como un péndulo borracho. Muchos recién llegados al oeste no estaban preparados para las inclemencias que los acuciaban, y colonias enteras desaparecieron tras unos años de su fundación, pero los que sobrevivían eran capaces de modelar aquella nueva tierra a su antojo. La industria maderera floreció cuando los bosques interminables cayeron talados. Los mares de arena escondían una gran riqueza de minerales y metales preciosos. Y solo los que estaban dispuestos a soportar esas adversidades y eran capaces de ello, cosecharían el botín que les ofrecía el Nuevo Mundo.</Spanish>
+		<Hungarian>Az amerikai kontinens zord vadonja kemény gyarmatosítókat követelt. Hatalmas erdőségeket és dzsungeleket kellett kiirtani, homoktengereken kellett átkelni. Mindezt úgy, hogy a kalandorok elviselték az időjárást, amely úgy változott a tüzes és a fagyos között, mint egy inga. A nyugatra érkezők közül sokan nem voltak felkészülve a megpróbáltatásokra. Egész kolóniák pusztultak el az érkezésük után néhány évvel, de akik túlélték, képesek voltak az új földet az általuk kívánt formába önteni. A faipar felrobbant, ahogy a végtelennek tűnő erdőket kivágták. A homoktengerek hatalmas ásványkincseket, arany- és ezüstlelőhelyeket hoztak. Csak azok voltak hajlandók és képesek dacolni az elemekkel, akik learathatták ennek az új világnak a kincseit.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PIONEER_STRATEGY</Tag>
@@ -2331,6 +2332,7 @@
 		<German>Ohne den Einsatz von [COLOR_UNIT_TEXT]Pionieren[COLOR_REVERT] ist es kaum möglich, große Siedlungen effektiv wirtschaften zu lassen.[PARAGRAPH:2]Man kann jedem Bürger, der sich in einer Siedlung aufhält, den Beruf [LINK=PROFESSION_PIONEER]Pionier[\LINK] zuweisen. Dafür muss die Einheit einmalig mit 50 [LINK=YIELD_TOOLS]Eisenwaren[\LINK] aus dem Lager ausgestattet werden. Alternativ dazu kann man einem beliebigen Auswanderer, der im europäischen Heimathafen auf die Überfahrt in die Neue Welt wartet, den Beruf Pionier zuweisen. Die dafür notwendigen Eisenwaren werden dabei automatisch in Europa gekauft.[PARAGRAPH:2]Der Pionier kann bestimmte Geländefelder durch die Errichtung einer passenden [LINK=CONCEPT_IMPROVEMENTS]Modernisierung[\LINK] aufwerten. Minen fördern dann mehr Erz und Silber, Lagerstätten mehr Holz und Felle, Bauernhöfe mehr Nahrung, Plantagen mehr Tabak, Zucker und Baumwolle. Die Aufwertung eines Geländefeldes ist nicht gratis, sondern kostet abhängig vom Aufwand einen bestimmten Betrag an [ICON_GOLD]. Auch wenn der Bau von Straßen nicht kostenlos ist, lohnt er sich doch, denn die Fortbewegungskosten für dieses Geländefeld reduzieren sich dadurch auf einen halben Bewegungspunkt.[PARAGRAPH:2]Pioniere können nicht kämpfen. Werden sie von einer feindlichen Einheit angegriffen, geraten sie in Gefangenschaft und stehen fortan dem Gegner zur Verfügung.[PARAGRAPH:2][COLOR_UNIT_TEXT]Kühne Pioniere[COLOR_REVERT] sind die Spezialisten für diesen Beruf, sie arbeiten doppelt so schnell. Man bekommt sie durch Anwerbung in [LINK=CONCEPT_EUROPE]Europa[\LINK] oder durch die Ausbildung in Siedlungen mit einer [LINK=BUILDING_SCHOOLHOUSE]Schule[\LINK] oder ihren Ausbauten.</German>
 		<Italian>Puoi assegnare a un colono la professione di pioniere nella schermata dell'insediamento, dandogli la capacità di costruire strade e miglioramenti! Prima devi però avere il necessario numero di attrezzi.</Italian>
 		<Spanish>Tenéis que asignar a un colono la profesión de Pionero en la pantalla del asentamiento, lo que permitirá construir carreteras y mejoras. No obstante, para ello habéis de tener el número necesario de Herramientas.</Spanish>
+		<Hungarian>[COLOR_UNIT_TEXT]Utászok[COLOR_REVERT] alkalmazása nélkül lehetetlen nagy településeket hatékonyan működtetni.[PARAGRAPH:2]Az [LINK=PROFESSION_PIONEER]utász[\LINK] szakmát bármelyik gyarmatosító elláthatja. Ehhez az egységnek 50 [LINK=YIELD_TOOLS]szerszám[\LINK] és 50 [LINK=YIELD_BAKERY_GOODS]ellátmány[\LINK] kell a raktárból. Lehet, hogy az ember nem csak kenyéren él, de az utász nem tud dolgozni nélküle. Alternatívaként az utász szakmát bármelyik kivándorlónak is adhatod, aki az európai hazakikötőben várja az átkelést az Újvilágba. A szükséges készleteket ekkor automatikusan megvásárolja Európában.[PARAGRAPH:2]Az utász a megfelelő [LINK=CONCEPT_IMPROVEMENTS]fejlesztés[\LINK] megépítésével elkészíthet bizonyos tereptárgyakat. A bányák így több ércet és ezüstöt, az erdők több fát és prémet, a farmok több élelmet, az ültetvények több dohányt, cukrot és gyapotot termelnek. Egy terep feljavítása nem ingyenes, hanem az erőfeszítéstől függően bizonyos mennyiségű [ICON_GOLD]-ba kerül. Még ha az utak építése nem is ingyenes, megéri, mert az ilyen mezők mozgásköltségei fél mozgáspontra csökkennek.[PARAGRAPH:2]Az utászok nem tudnak harcolni. Ha ellenséges egység támadja meg őket, foglyokká válnak és ezután az ellenség rendelkezésére állnak.[PARAGRAPH:2]A [COLOR_UNIT_TEXT]képzett utászok[COLOR_REVERT] ennek a szakmának a specialistái. Kétszer olyan gyorsan dolgoznak. Fel lehet őket bérelni [LINK=CONCEPT_EUROPE]Európában[\LINK], és [LINK=CONCEPT_TRAINING]kiképezni[\LINK] is lehet őket egy olyan kolónián, ahol van [LINK=BUILDING_SCHOOLHOUSE]iskola[\LINK] vagy annak valamelyik továbbfejlesztése.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREACHER</Tag>
@@ -2360,6 +2362,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Проповедник:Проповедники</Russian>
+		<Hungarian>Pap:Pap</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREACHER_HELP</Tag>
@@ -2372,6 +2375,7 @@
 		<German>Es ist die Aufgabe und die Verantwortung des Predigers einer Kolonie, die Gläubigen zu führen, die Heiden zu bekehren und sicherzustellen, daß niemand vom Pfad der Gerechten abkommt.[NEWLINE]Prediger, die sich zum Teil auf raue, aufgeladene Emotion und zum Teil auf gelehrte Argumente stützen, ziehen Gläubige an, selbst wenn die einen Ozean überqueren müssen, um ihnen zuhören zu können.[NEWLINE]Einen solchen Prediger in eine Kolonie zu bringen, ist eine sichere Methode, die Auswanderung wesentlich zu erhöhen.</German>
 		<Italian>È compito e dovere del predicatore di una colonia guidare i fedeli, convertire i pagani e assicurare che nessuno si allontani dal sentiero della virtù.[NEWLINE]I predicatori, che si affidano in parti uguali alle nude e potenti emozioni e alle discussioni istruite, sono un potente richiamo per i fedeli, anche se devono attraversare un oceano per sentirli parlare.[NEWLINE]Portare un tale predicatore in una colonia è un modo sicuro per stimolarne notevolmente l'immigrazione.</Italian>
 		<Spanish>Es el deber y la obligación de los Predicadores de una colonia guiar a los fieles, convertir a los infieles y procurar que nadie se aparte del buen camino.[NEWLINE]Recurriendo casi a partes iguales en las puras cargas de emoción y en los argumentos eruditos, los Predicadores son una atracción muy poderosa para los fieles, aunque tengan que cruzar todo un océano para oírlos hablar.[NEWLINE]Traer a un Predicador así a una colonia es una manera segura de conseguir que aumente la emigración a ésta.</Spanish>
+		<Hungarian>A kolónia papjainak feladata és kötelessége, hogy vezessék a híveket, megtérítsék a pogányokat, és gondoskodjanak arról, hogy senki ne térjen le az igazság útjáról.[NEWLINE]Vigasztalják a nyomorgókat és megintik az elkényelmesedőket. A papok egyformán támaszkodnak a nyers, feltöltött érzelmekre és a tanult, tudományos érvekre, és erős vonzerőt jelentenek a hívek számára, még akkor is, ha egy óceánon át kell kelniük, hogy szabadon hallgathassák őket.[NEWLINE]Egy ilyen pap behozatala egy kolóniába biztos módja annak, hogy nagymértékben növeld a bevándorlást.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREACHER_STRATEGY</Tag>
@@ -2380,6 +2384,7 @@
 		<German>Viele Europäer sind in die Neue Welt ausgewandert, weil sie hofften, dort ungehindert ihre religiöse Überzeugung entfalten zu können. Dieses historische Motiv wird durch das Spielfeature der [LINK=YIELD_CROSSES]Kreuze[\LINK] nachgebildet.[PARAGRAPH:2]Jeweils ein Kreuz entsteht pro Spielrunde automatisch in jeder Siedlung. Baut man eine [COLOR_BUILDING_TEXT]Kirche[COLOR_REVERT] und teilt ihr ein bis zwei Bürger im Beruf des [COLOR_UNIT_TEXT]Predigers[COLOR_REVERT] zu, entstehen zusätzliche Kreuze. Baut man anschließend eine [COLOR_BUILDING_TEXT]Kathedrale[COLOR_REVERT], entstehen doppelt so viele Kreuze pro predigendem Bürger. Setzt man statt eines einfachen Bürgers einen [LINK=UNIT_PRIEST]Frommen Priester[\LINK] oder einen [LINK=UNIT_PREACHER]Mitreißenden Prediger[\LINK] ein, verdoppelt dies ebenfalls die Zahl der entstehenden Kreuze. Schuldknechte, Konvertierte Ureinwohner und Kleinkriminelle erzeugen dagegen weniger Kreuze.[PARAGRAPH:2]Im Europabildschirm kann man ablesen, wieviele Kreuze bislang zusammengekommen sind. Dabei werden die Kreuze aller Siedlungen addiert. Ist eine bestimmte Zahl von Kreuzen erreicht, hat man einen Europäer davon überzeugt, sein Heil in der Neuen Welt zu suchen. Er steht dann in Europa zur Überfahrt bereit. Mit jedem neuen Emigranten steigt die Zahl der Kreuze, die man gespart haben muss, um einen weiteren Auswanderer zu gewinnen.[PARAGRAPH:2]Im Europabildschirm sind immer vier potentielle Emigranten zu sehen. Wird ein neuer Auswanderer freigeschaltet, wird er zufällig aus ihrem Kreis bestimmt. Durch Zahlung einer Geldprämie kann man die Freischaltung beschleunigen und sich gezielt einen der vier Auswanderungswilligen auswählen. Die Höhe dieser Geldprämie hängt davon ab, wieviele Kreuze noch fehlen.</German>
 		<Italian>Un colono mandato a lavorare in una [COLOR_BUILDING_TEXT]chiesa[COLOR_REVERT] o in una [COLOR_BUILDING_TEXT]cattedrale[COLOR_REVERT] assumerà la professione di predicatore, aumentando il numero di [COLOR_HIGHLIGHT_TEXT]croci[COLOR_REVERT] prodotte dall'insediamento. Assegnando a questo lavoro dei [COLOR_UNIT_TEXT]predicatori fanatici[COLOR_REVERT] aumenterai ulteriormente la produzione di [COLOR_HIGHLIGHT_TEXT]croci[COLOR_REVERT].</Italian>
 		<Spanish>Un Colono asignado a trabajar en una [COLOR_BUILDING_TEXT]Iglesia[COLOR_REVERT] o [COLOR_BUILDING_TEXT]Catedral[COLOR_REVERT] adoptará la profesión de Predicador, que aumenta el número de [COLOR_HIGHLIGHT_TEXT]Cruces[COLOR_REVERT] que produce el asentamiento. Los [COLOR_UNIT_TEXT]Predicadores exaltados[COLOR_REVERT] destinados a este cometido aumentarán aún más la producción de [COLOR_HIGHLIGHT_TEXT]Cruces[COLOR_REVERT] del asentamiento.</Spanish>
+		<Hungarian>A lakos, akit egy [LINK=BUILDING_CHAPEL]kápolnában[\LINK] vagy annak valamelyik továbbfejlesztésében való munkára osztanak be, [COLOR_HIGHLIGHT_TEXT]papként[COLOR_REVERT] dolgozik, növelve a településed által előállított [LINK=YIELD_CROSSES]keresztek[\LINK] számát. [LINK=UNIT_PREACHER]Hitszónokok[\LINK] vagy [LINK=UNIT_PRIEST]Tiszteletes Papok[\LINK] tovább növelik településed kereszttermelését.[PARAGRAPH:2]A keresztekről további információkat a [LINK=CONCEPT_IMMIGRATION]Bevándorlás[\LINK] fejezetben találsz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREMIUM_FUR_TRADER</Tag>
@@ -2409,6 +2414,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Скорняк (премиумные шубы):Скорняки (премиумные шубы)</Russian>
+		<Hungarian>Bundakészítő:Bundakészítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREMIUM_FUR_TRADER_HELP</Tag>
@@ -2421,6 +2427,7 @@
 		<German>Der Trapper oder der Jäger tauschte seine Felle bei Händlern gegen Gold, Nahrung, Kugeln, Schießpulver oder andere Vorräte ein. Dieser Händler waren oft zugleich Pelzhändler und stellten aus den Fellen einfache Übermäntel oder Umhänge her. Manchmal bearbeiteten sie die Felle aber auch nur, reinigten und schnitten sie zu und verkauften sie dann nach Europa.</German>
 		<Italian>Nel Nuovo Mondo, quella del fabbricante di mantelli era una professione estremamente proficua. Esistevano letteralmente migliaia di animali sconosciuti nei boschi delle Americhe e molti avevano pellicce morbide e facilmente lavorabili, rendendo il lavoro del fabbricante di mantelli ancora più facile. E il valore delle pellicce del Nuovo Mondo era tale che, al di fuori dei più grandi centri abitati, venivano spesso utilizzate come una forma di valuta.</Italian>
 		<Spanish>La profesión de Confeccionista de abrigos era una de las más lucrativas en el Nuevo Mundo. Había literalmente miles de animales por descubrir esperando en las regiones más apartadas de las Américas. Y, para suerte del Confeccionista de abrigos, tenían Pieles suaves y fáciles de procesar, lo cual les facilitaba aún más el trabajo. Tal era el valor de las Pieles del Nuevo Mundo que, fuera de los núcleos de población principales, se usaban a menudo como moneda de cambio.</Spanish>
+		<Hungarian>A bundakészítői szakma az Újvilágban igen forgalmas és jövedelmező volt. Az amerikai kontinens távoli erdeiben végtelen számú ismeretlen állat élt. És a bundakészítők legnagyobb örömére sokuknak puha, könnyen feldolgozható szőrméje volt, ami megkönnyítette a bundakészítők munkáját. Az újvilági szőrmék értéke akkora volt, hogy a nagyobb népességű központokon kívül egyfajta fizetőeszközzé váltak.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_PREMIUM_FUR_TRADER_STRATEGY</Tag>
@@ -2429,6 +2436,7 @@
 		<German>Wenn man einen Bürger anweist, im [COLOR_BUILDING_TEXT]Haus des Pelzhändlers[COLOR_REVERT], einem [COLOR_BUILDING_TEXT]Pelzhandelsposten[COLOR_REVERT] oder einer [COLOR_BUILDING_TEXT]Pelzwarenfabrik[COLOR_REVERT] zu arbeiten, nimmt der Bürger den Pelzhändlerberuf an. Weist man dem Beruf einen [COLOR_UNIT_TEXT]Meister-Pelzhändler[COLOR_REVERT] zu, steigert das die Produktion von [COLOR_HIGHLIGHT_TEXT]Pelzwaren[COLOR_REVERT] um 100 Prozent. Der Verbrauch an [COLOR_HIGHLIGHT_TEXT]Fellen[COLOR_REVERT] steigt entsprechend.</German>
 		<Italian>Se mandi un colono a lavorare in una [COLOR_BUILDING_TEXT]casa del pellicciaio[COLOR_REVERT], un [COLOR_BUILDING_TEXT]negozio di pellicce[COLOR_REVERT] o una [COLOR_BUILDING_TEXT]fabbrica di mantelli[COLOR_REVERT], questi assumerà la professione di fabbricante di mantelli. Se assegni il lavoro a un [COLOR_UNIT_TEXT]mastro pellicciaio[COLOR_REVERT] aumenterai il numero di [COLOR_HIGHLIGHT_TEXT]mantelli[COLOR_REVERT] creati ogni turno, ma anche il numero di [COLOR_HIGHLIGHT_TEXT]pellicce[COLOR_REVERT] consumate.</Italian>
 		<Spanish>Meter a un Colono en una [COLOR_BUILDING_TEXT]Casa del peletero[COLOR_REVERT], una [COLOR_BUILDING_TEXT]Peletería[COLOR_REVERT] o una [COLOR_BUILDING_TEXT]Fábrica de abrigos[COLOR_REVERT] asignará al colono a la profesión de Confeccionista de abrigos. Asignar a un [COLOR_UNIT_TEXT]Maestro peletero[COLOR_REVERT] al puesto aumentará la cantidad de [COLOR_HIGHLIGHT_TEXT]Abrigos[COLOR_REVERT] creados cada turno, pero también el número de [COLOR_HIGHLIGHT_TEXT]Pieles[COLOR_REVERT] consumidas.</Spanish>
+		<Hungarian>Ha egy lakost egy [LINK=BUILDING_FUR_TRADERS_HOUSE]prémboltban[\LINK], [LINK=BUILDING_FUR_TRADING_POST]prémkereskedő állomásba[\LINK] vagy [LINK=BUILDING_FUR_FACTORY]kabátgyárba[\LINK] helyezel dolgozni, akkor választhatod neki a bundakészítő szakmát, így [LINK=YIELD_PREMIUM_FUR]szőrméből[\LINK] [LINK=YIELD_PREMIUM_COATS]bundákat[\LINK] készíthet. Egy [LINK=UNIT_FUR_TRADER]kabátkészítő mester[\LINK] alkalmazása megnöveli a körönként előállított bundák számát, de ez azt is jelenti, hogy több szőrmét kell felhasználniuk.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_RANCHER</Tag>
@@ -2458,6 +2466,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Пастух (лошади):Пастухи (лошади)</Russian>
+		<Hungarian>Lótenyésztő:Lótenyésztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_RANCHER_HELP</Tag>
@@ -2474,6 +2483,7 @@
 		<German>Kolonisten auf einem Flachland-Geländefeld ([LINK=TERRAIN_GRASS]Grasland[\LINK, [LINK=TERRAIN_PLAINS]Ebene[\LINK], [LINK=TERRAIN_PRAIRIE]Prärie[\LINK], [LINK=TERRAIN_SAVANNAH]Savanne[\LINK]), können den Beruf [COLOR_HIGHLIGHT_TEXT]Züchter (Pferde)[COLOR_REVERT] ergreifen, wodurch sich die Anzahl neuer [LINK=YIELD_HORSES]Pferde[\LINK] in Ihrer Kolonie jede Runde erhöht. Wenn du einen [LINK=UNIT_RANCHER]erfahrenen Züchter[\LINK] mit diesem Beruf beauftragst, erhöht sich die Anzahl der Pferde in deiner Kolonie erheblich. Beachten Sie, dass Pferde nur gezüchtet werden können, wenn bereits welche vorhanden sind.[PARAGRAPH:2]Weitere Informationen finden Sie unter [LINK=CONCEPT_CATTLE_OR_SHEEP_BREEDING]Tierzucht[\LINK].</German>
 		<Italian>I coloni mandati a lavorare in una [COLOR_BUILDING_TEXT]stalla[COLOR_REVERT] o in una [COLOR_BUILDING_TEXT]fattoria[COLOR_REVERT] assumeranno la professione di allevatori, aumentando nella colonia il numero di nuovi [COLOR_HIGHLIGHT_TEXT]cavalli[COLOR_REVERT] a ogni turno. Assegnando un [COLOR_UNIT_TEXT]mastro allevatore[COLOR_REVERT] a questo stesso lavoro aumenterai notevolmente il numero di [COLOR_HIGHLIGHT_TEXT]cavalli[COLOR_REVERT] nati nella tua colonia.</Italian>
 		<Spanish>Los Colonos asignados a trabajar en un [COLOR_BUILDING_TEXT]Establo[COLOR_REVERT] o [COLOR_BUILDING_TEXT]Rancho[COLOR_REVERT] adoptarán la profesión de Ranchero, que aumenta el número de [COLOR_HIGHLIGHT_TEXT]Caballos[COLOR_REVERT] que hay en la colonia cada turno. Asignar a un [COLOR_UNIT_TEXT]Maestro ranchero[COLOR_REVERT] esta profesión aumentará sustancialmente el número de [COLOR_HIGHLIGHT_TEXT]Caballos[COLOR_REVERT] que dé la colonia.</Spanish>
+		<Hungarian>A [LINK=YIELD_LOVAK]lovak[\LINK] tenyésztésére használható területen dolgozó lakosok [COLOR_HIGHLIGHT_TEXT]lótenyésztők[COLOR_REVERT] lehetnek, ami minden körben növeli a kolóniádban a [COLOR_HIGHLIGHT_TEXT]lovak[COLOR_REVERT] számát. Ha egy [LINK=UNIT_RANCHER]szakértő állattenyésztőt[\LINK] alkalmazol, az jelentősen megnöveli a kolóniádon tenyésztett lovak számát. Vedd figyelembe, hogy lovakat csak akkor lehet tenyészteni, ha már van belőlük.[PARAGRAPH:2]További információért lásd a [LINK=CONCEPT_CATTLE_OR_SHEEP_BREEDING]Lovak, Marhák és Juhok Tenyésztése[\LINK] fejezetet.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_RED_PEPPER_PLANTER</Tag>
@@ -2503,6 +2513,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Плантатор красного перца:Плантаторы красного перца</Russian>
+		<Hungarian>Chilipaprika Termesztő:Chilipaprika Termesztő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_RED_PEPPER_PLANTER_HELP</Tag>
@@ -2513,12 +2524,14 @@
 		<English>The cayenne pepper, also known as the Guinea spice, Cow Horn Pepper, aleva or bird pepper or, especially in its powdered form, red pepper, is a hot, red chili pepper used to flavour dishes and for medicinal purposes. Named for the city of Cayenne in French Guiana, it is a cultivar of Capsicum annuum related to bell peppers, jalapenos, and others. The Capsicum genus is in the nightshade family.</English>
 		<French>Capsicum frutescens est un « piment de Cayenne ». Il appartient à la famille des Solanaceae et est cultivé pour ses fruits à la saveur particulièrement piquante. Sur l'échelle de Scoville, il est noté de 30 000 jusqu'à 50 000. Il en existe plusieurs variétés, dont Capsicum frutescens tabasco qui entre dans la composition de la sauce du même nom.</French>
 		<German>Der Cayenne-Pfeffer, auch bekannt als Guinea-Gewürz oder auch Roter Pfeffer, ist ein scharfer roter Chili-Pfeffer, der genutzt wird, um Gerichte zu verfeinern, oder auch als Medizin Anwendung findet. Benannt nach der Stadt Cayenne in Französisch-Guayana, ist sie eine Sorte von Capsicum annuum, verwandt mit Paprika, Jalapenos und anderen. Capsicum genus zählt zu den Nachtschattengewächsen.</German>
+		<Hungarian>A cayenne-bors, más néven guineai fűszer, tehénszarv-bors, aleva- vagy madárbors, vagy - különösen porított formában - pirospaprika, csípős, vörös chilipaprika, amelyet ételek ízesítésére és gyógyászati célokra használnak. A francia guyanai Cayenne városáról nevezték el és a Capsicum annuum egyik fajtája, amely a paprikával, a jalapenóval és másokkal rokon. A Capsicum nemzetség a nadragulyásfélék családjába tartozik.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_RED_PEPPER_PLANTER_STRATEGY</Tag>
 		<English>Hills on [LINK=TERRAIN_PLAINS]prairie[\LINK] tiles can produce [LINK=YIELD_RED_PEPPER]red pepper[\LINK] if a colonist works as [COLOR_HIGHLIGHT_TEXT]red pepper planter[COLOR_REVERT] on that tile. You double the output when that colonist is an [LINK=UNIT_RED_PEPPER_PLANTER]expert red pepper planter[\LINK].</English>
 		<French>Les collines sur les [LINK=TERRAIN_PLAINS]plaines[\LINK] et savanes peuvent produire du [LINK=YIELD_RED_PEPPER]piment[\LINK] si un colon y exerce la profession de [COLOR_HIGHLIGHT_TEXT]planteur de piment[COLOR_REVERT]. La production est doublée avec un specialiste, le [LINK=UNIT_RED_PEPPER_PLANTER]expert planteur de piment[\LINK].</French>
 		<German>Hügelfelder in der [LINK=TERRAIN_PLAINS]Prärie[\LINK] können [LINK=YIELD_RED_PEPPER]Roten Pfeffer[\LINK] hervorbringen, wenn dem dort arbeitenden Kolonisten der Beruf [COLOR_HIGHLIGHT_TEXT]Pfefferpflanzer[COLOR_REVERT] zugewiesen wurde. Ihre Pfefferernte kann erheblich gesteigert werden, wenn Sie dem Beruf einen [LINK=UNIT_RED_PEPPER_PLANTER]Erfahrenen Pfefferpflanzer[\LINK] zuweisen.</German>
+		<Hungarian>A [LINK=TERRAIN_PLAINS]prérin[\LINK] lévő dombokon lehetséges [LINK=YIELD_RED_PEPPER]chilipaprikát[\LINK] termeszteni, ha egy lakos [COLOR_HIGHLIGHT_TEXT]chilipaprika termesztőként[COLOR_REVERT] dolgozik ott. Megduplázza a termést, ha az a lakos [LINK=UNIT_RED_PEPPER_PLANTER]tapasztalt chilipaprika termesztő[\LINK].</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROPES_MAKER</Tag>
@@ -2549,6 +2562,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Канатный мастер (лен):Канатные мастера (лен)</Russian>
+		<Hungarian>Kötélkészítő (Kender):Kötélkészítő (Kender)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROPES_MAKER_HELP</Tag>
@@ -2559,12 +2573,14 @@
 		<English>Rope has been an essential tool for hunting, pulling, fastening, attaching, carrying, lifting and climbing since prehistoric times. For five hundred years, until the end of the 18th century, rope making throughout Europe and in European overseas colonies was done in long buildings called ropewalks which allowed teams of rope makers to spread out the hemp fibers, beat them and twist them together to create ropes. The great length of the ropewalks allowed for the creation of ropes measuring up to 300 yards.</English>
 		<French>Depuis la préhistoire, le cordage est un outil essentiel pour chasser, tirer, attacher, fixer, porter, soulever et grimper. Pendant cinq cents ans, jusqu'à la fin du 18e siècle, la fabrication des cordages en Europe et dans les colonies européennes d'outre-mer se faisait dans de longs bâtiments appelés corderie, qui permettaient aux équipes de cordistes d'étaler les fibres de chanvre, de les battre et de les tordre ensemble pour créer des cordages. La grande longueur des trottoirs à cordages permettait de créer des cordages mesurant jusqu'à 300 mètres.</French>
 		<German>Seile sind seit prähistorischen Zeiten ein unverzichtbares Werkzeug zum Jagen, Ziehen, Befestigen, Anbinden, Tragen, Heben und Klettern. Fünfhundert Jahre lang, bis zum Ende des 18. Jahrhunderts, wurde die Seilherstellung in ganz Europa und in den europäischen Überseekolonien in langen Gebäuden, den sogenannten Reeperbahnen, durchgeführt, die es den Reepschlägern ermöglichten, die Hanffasern auszubreiten, sie zu schlagen und zu Seilen zusammenzudrehen. Die große Länge der Reeperbahnen ermöglichte die Herstellung von Seilen mit einer Länge von bis zu 300 Metern.</German>
+		<Hungarian>A kötél már az őskor óta alapvető eszköz a vadászat, a húzás, a rögzítés, a szállítás, az emelés és a hegymászás során. Ötszáz éven át, egészen a 18. század végéig, a kötélkészítés Európa-szerte és az európai tengerentúli gyarmatokon hosszú épületekben, úgynevezett kötélverőkben folyt, amelyek lehetővé tették, hogy a kötélkészítők csapatai kiterítsék a kenderrostokat, megverjék és összecsavarják őket, hogy kötelet készítsenek belőlük. A kötélverő épületek nagy hossza lehetővé tette, hogy akár 300 méteres köteleket is készítsenek.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROPES_MAKER_STRATEGY</Tag>
 		<English>[COLOR_UNIT_TEXT]Ropers[COLOR_REVERT] produce [LINK=YIELD_ROPE]ropes[\LINK] from [LINK=YIELD_HEMP]hemp[\LINK] or [LINK=YIELD_FLAX]flax[\LINK]. They can do this in buildings like the [LINK=BUILDING_LANDING_STAGE]pier[\LINK] or one of its upgrades. The most effective colonists for this craft are [LINK=UNIT_ROPES_MAKER]master ropers[\LINK].</English>
 		<French>Les [COLOR_UNIT_TEXT]cordeliers[COLOR_REVERT] produisent de la [LINK=YIELD_ROPE]cordage[\LINK] à partir de [LINK=YIELD_HEMP]chanvre[\LINK] ou [LINK=YIELD_FLAX]lin[\LINK]. Ils travaillent dans les docks et les ports, dans des bâtiments comme la [LINK=BUILDING_LANDING_STAGE]embarcadère[\LINK] ou l'une de ses améliorations. Les colons les plus efficaces pour cet engin sont les [LINK=UNIT_ROPES_MAKER]maîtres cordeliers[\LINK].</French>
 		<German>[COLOR_UNIT_TEXT]Reepschläger[COLOR_REVERT] stellen [LINK=YIELD_ROPE]Seile[\LINK] aus [LINK=YIELD_HEMP]Hanf[\LINK] oder [LINK=YIELD_FLAX]Flachs[\LINK] her. Die Herstellung findet meist in Gebäuden der Hafengegend statt, also dem [LINK=BUILDING_DOCK]Landungssteg[\LINK] oder einer seiner Ausbaustufen. Der effektivste Kolonist in diesem Handwerk ist der [LINK=UNIT_ROPES_MAKER]Seilermeister[\LINK].</German>
+		<Hungarian>A [COLOR_UNIT_TEXT]kötélkészítők[COLOR_REVERT] [LINK=YIELD_ROPE]köteleket[\LINK] állítanak elő [LINK=YIELD_HEMP]kenderből[\LINK] vagy [LINK=YIELD_FLAX]lenből[\LINK]. Ezt olyan épületekben tehetik meg, mint a [LINK=BUILDING_LANDING_STAGE]móló[\LINK] vagy annak egyik továbbfejlesztése. A leghatékonyabbak ebben a szakmában a [LINK=UNIT_ROPES_MAKER]Kötélkészítő Mesterek[\LINK].</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_CAVALRY</Tag>
@@ -2594,6 +2610,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевская кавалерия</Russian>
+		<Hungarian>Királyi Lovasság:Királyi Lovasság</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_CAVALRY_HELP</Tag>
@@ -2601,7 +2618,8 @@
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_CAVALRY_PEDIA</Tag>
-		<English>Heavy cavalry were the colonial equivalent of charging knights in medieval times. They used height, speed, and size to dominate opponents on foot. They also had a powerful psychological impact just before physical impact.</English>
+		<English>Heavy cavalry were the colonial equivalent of charging knights in medieval times. They used height, speed, and size to dominate opponents on foot. They also had a powerful psychological impact on infantry waiting for physical impact.</English>
+		<Hungarian>A nehézlovasság a gyarmati korszakban a középkori rohamozó lovagok megfelelője volt. Magasságukat, sebességüket és termetüket kihasználva uralkodtak a gyalogos ellenfelek felett. Emellett a fizikai ütközés előtt hatalmas pszichológiai hatást is gyakoroltak.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_CAVALRY_STRATEGY</Tag>
@@ -2635,6 +2653,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевские драгуны</Russian>
+		<Hungarian>Királyi Dragonyos:Királyi Dragonyos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_DRAGOON_HELP</Tag>
@@ -2643,6 +2662,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_DRAGOON_PEDIA</Tag>
 		<English>Dragoons are soldiers trained to shoot from horseback. The ability to fire a musket with any semblance of accuracy while galloping across a battlefield required intense training and the dragoons were rightly respected for their mastery of this skill. Nearly every power in Europe fielded dragoons - Napoleon Bonaparte was especially fond of their combination of force and maneuverability.</English>
+		<Hungarian>A dragonyosok olyan katonák, akiket lóháton való lövészetre képeztek ki. Ahhoz, hogy a csatatéren vágtázás közben is valamennyire pontosan tudjanak lőni a muskétával, intenzív kiképzésre volt szükség, és a dragonyosokat méltán tisztelték e képességük mesteri elsajátításáért. Európában szinte minden nagyhatalom rendelkezett dragonyosokkal – Bonaparte Napóleon különösen kedvelte az erő és a manőverezőképesség ezen kombinációját.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_DRAGOON_STRATEGY</Tag>
@@ -2676,6 +2696,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевская легкая пехота</Russian>
+		<Hungarian>Királyi Könnyű Gyalogos:Királyi Könnyű Gyalogos</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LIGHT_INFANTRY_HELP</Tag>
@@ -2684,6 +2705,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LIGHT_INFANTRY_PEDIA</Tag>
 		<English>Professional musketeers and riflemen, trained and disciplined, dominated European wars from the sixteenth century onward. Light infantry could move quickly though in the wilderness they struggled to adapt to guerrilla warfare.[NEWLINE]Native Nations soon became skilled with captured European weapons and horses. The Comanche wiped out the Spanish and killed any new arrivals for over a century. Ultimately Spain sold land it no longer controlled to the United States.</English>
+		<Hungarian>A képzett és fegyelmezett hivatásos muskétások és puskások a 16. századtól kezdve uralták az európai háborúkat. Az Újvilágban a sorkatonák gyorsan elfoglalták a településeket, bár a vadonban sebezhetőek voltak az indiánokkal szemben.[NEWLINE]Ahhoz, hogy legyőzzék a sorokban tüzelő gyalogságot, az indiánoknak hatalmas túlerőre volt szükségük. A kontinens belsejében gyakran rendelkeztek ezzel és a helyi lakosság támogatásával is. A komancsok több mint egy évszázadon át pusztították a spanyolokat és megölték az újonnan érkezőket. Végül Spanyolország eladta az Egyesült Államoknak azokat a területeket, amelyek felett már nem volt hatalma.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LIGHT_INFANTRY_STRATEGY</Tag>
@@ -2717,6 +2739,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Королевская линейная пехота</Russian>
+		<Hungarian>Királyi Sorkatona:Királyi Sorkatona</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LINE_INFANTRY_HELP</Tag>
@@ -2725,6 +2748,7 @@
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LINE_INFANTRY_PEDIA</Tag>
 		<English>Professional musketeers and riflemen, trained and disciplined, dominated European wars from the sixteenth century onward. In the New World, line infantry quickly captured settlements though in the wilderness they were vulnerable to guerrilla warfare.[NEWLINE]To win against infantry firing in ranks Native Nations needed overwhelming numerical superiority. In the interior of the continent they often had that, and the support of the people. The Comanche wiped out the Spanish and killed any new arrivals for over a century. Ultimately Spain sold land it no longer controlled to the United States.</English>
+		<Hungarian>A képzett és fegyelmezett hivatásos muskétások és puskások a 16. századtól kezdve uralták az európai háborúkat. Az Újvilágban a sorkatonák gyorsan elfoglalták a településeket, bár a vadonban sebezhetőek voltak az indiánokkal szemben.[NEWLINE]Ahhoz, hogy legyőzzék a sorokban tüzelő gyalogságot, az indiánoknak hatalmas túlerőre volt szükségük. A kontinens belsejében gyakran rendelkeztek ezzel és a helyi lakosság támogatásával is. A komancsok több mint egy évszázadon át pusztították a spanyolokat és megölték az újonnan érkezőket. Végül Spanyolország eladta az Egyesült Államoknak azokat a területeket, amelyek felett már nem volt hatalma.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_ROYAL_LINE_INFANTRY_STRATEGY</Tag>
@@ -2759,6 +2783,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Парусный мастер (конопля):Парусные мастера (конопля)</Russian>
+		<Hungarian>Vitorlakészítő (Len):Vitorlakészítő (Len)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SAILCLOTH_MAKER_COTTON</Tag>
@@ -2770,6 +2795,7 @@
 			<Plural>0:1</Plural>
 		</German>
 		<Russian>Парусный мастер (хлопок):Парусные мастера (хлопок)</Russian>
+		<Hungarian>Vitorlakészítő (Kender):Vitorlakészítő (Kender)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SAILCLOTH_MAKER_HELP</Tag>
@@ -2780,12 +2806,14 @@
 		<English>Sailcloth making has long been considered a skilled art.[NEWLINE]For sails to be built sailcloth makers have to design and carefully measure several panels which are cut and intricately sewn together to form the foil for each sail.</English>
 		<French>La confection de toiles à voile a longtemps été considérée comme un art artisanal.[NEWLINE]Les fabricants de toiles à voile conçoivent et mesurent avec soin plusieurs panneaux qui seront coupés et cousus ensemble de manière complexe pour former la feuille de chaque voile.</French>
 		<German>Die Herstellung von Segeltuch gilt seit langem als eine hohe Kunst.[NEWLINE]Segelmacher entwerfen und messen sorgfältig mehrere Bahnen, die geschnitten und aufwendig zusammengenäht werden, um die Oberfläche für jedes Segel zu bilden.</German>
+		<Hungarian>A vitorlavászon készítése régóta mesterségnek számít.[NEWLINE]A vitorlák elkészítéséhez a vitorlakészítőknek több méretet kell megtervezniük és gondosan kimérniük, amelyeket kivágnak és bonyolultan összevarrnak, hogy kialakítsák az egyes vitorlákat.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SAILCLOTH_MAKER_STRATEGY</Tag>
 		<English>[COLOR_UNIT_TEXT]Sailmakers[COLOR_REVERT] produce [LINK=YIELD_SAILCLOTH]sailcloth[\LINK] from [LINK=YIELD_HEMP]hemp[\LINK] or [LINK=YIELD_FLAX]flax[\LINK]. They do this in buildings like the [LINK=BUILDING_DOCK]dock[\LINK] or one of its upgrades. The most effective units for this craft are [LINK=UNIT_SAILCLOTH_MAKER]master sailmakers[\LINK].</English>
 		<French>Les [COLOR_UNIT_TEXT]voiliers[COLOR_REVERT] produisent des [LINK=YIELD_SAILCLOTH]voiles[\LINK] à partir de [LINK=YIELD_HEMP]chanvre[\LINK] ou [LINK=YIELD_FLAX]chanvre[\LINK]. Ils travaillent dans les docks et les ports, dans des bâtiments comme la [LINK=BUILDING_DOCK]docks[\LINK] ou l'une de ses améliorations. Les colons les plus efficaces pour cet engin sont les [LINK=UNIT_SAILCLOTH_MAKER]maîtres cordeliers[\LINK].</French>
 		<German>[COLOR_UNIT_TEXT]Segelmacher[COLOR_REVERT] verarbeiten [LINK=YIELD_HEMP]Hanf[\LINK] oder [LINK=YIELD_FLAX]Flachs[\LINK] zu [LINK=YIELD_SAILCLOTH]Segeltuch[\LINK]. Die Herstellung findet meist in Gebäuden des [LINK=BUILDING_DOCK]Hafens[\LINK] statt und ist noch effektiver, wenn Sie dem Beruf einen [LINK=UNIT_SAILCLOTH_MAKER]Meister-Segelmacher[\LINK] zuweisen.</German>
+		<Hungarian>A [COLOR_UNIT_TEXT]vitorlakészítők[COLOR_REVERT] [LINK=YIELD_SAILCLOTH]vitorlavásznat[\LINK] készítenek [LINK=YIELD_HEMP]kenderből[\LINK] vagy [LINK=YIELD_FLAX]lenből[\LINK]. Ezt olyan épületekben végzik, mint a [LINK=BUILDING_LANDING_STAGE]móló[\LINK] vagy annak egyik továbbfejlesztése. Ezt a szakmát leghatékonyabban a [LINK=UNIT_SAILCLOTH_MAKER]vitorlakészítő mesterek[\LINK] végzik.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SALT_MINER</Tag>
@@ -2815,6 +2843,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Добытчик соли:Добытчики соли</Russian>
+		<Hungarian>Sóbányász:Sóbányász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SALT_MINER_HELP</Tag>
@@ -2829,6 +2858,7 @@
 		<English>By putting a colonist to toil on a [LINK=TERRAIN_DESERT]desert[\LINK] tile, you can give him the [COLOR_HIGHLIGHT_TEXT]salt miner[COLOR_REVERT] profession to provide your settlement with useful [LINK=YIELD_RAW_SALT]rock salt[\LINK]. Assigning an [LINK=UNIT_MINER]expert miner[\LINK] to this job will yield more rock salt.</English>
 		<French>Le [COLOR_HIGHLIGHT_TEXT]sel brut[COLOR_REVERT] peut être transformé en [COLOR_HIGHLIGHT_TEXT]Sel alimentaire[COLOR_REVERT]. Utilisez un [COLOR_UNIT_TEXT]expert mineur[COLOR_REVERT] pour produire deux fois plus de [COLOR_HIGHLIGHT_TEXT]sel brut[COLOR_REVERT].</French>
 		<German>[COLOR_HIGHLIGHT_TEXT]Steinsalz[COLOR_REVERT] kann zu [COLOR_HIGHLIGHT_TEXT]Salz[COLOR_REVERT] weiterverarbeitet werden. Dieses erzielt beim Verkauf einen hohen Preis, sowohl in Europa, wie auch auf dem Binnenmarkt der Kolonien. Wenn Sie diesem Beruf einen [COLOR_UNIT_TEXT]Erfahrenen Minenarbeiter[COLOR_REVERT] zuweisen, erhalten Sie sogar noch mehr von diesem durchaus lohnenden Gut!</German>
+		<Hungarian>Ha egy lakost egy [LINK=TERRAIN_DESERT]sivatag[\LINK] mezőn dolgoztatsz, választhatod neki a [COLOR_HIGHLIGHT_TEXT]sóbányász[COLOR_REVERT] szakmát, hogy hasznos [LINK=YIELD_RAW_SALT]kősóval[\LINK] lássa el a települést. Ha egy [LINK=UNIT_MINER]tapasztalt bányászt[\LINK] bízol meg ezzel a munkával, akkor több kősót kapsz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SALT_TRADER</Tag>
@@ -2858,6 +2888,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Производитель соли:Производители соли</Russian>
+		<Hungarian>Sókészítő:Sókészítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SALT_TRADER_HELP</Tag>
@@ -2868,12 +2899,14 @@
 		<English>The European exploration of the New World included the discovery of deposits of rock salt, in demand since ancient times when Carthage captured slaves from Britannia and Germania for the salt mines. The raw resource could be exported but it was much more valuable processed, and the industry also supplied a strong domestic demand.</English>
 		<French>L'exploration européenne du Nouveau Monde a permis la découverte de gisements de sel gemme, recherché depuis l'Antiquité, lorsque Carthage capturait des esclaves de Britannia et de Germania pour les mines de sel. La ressource brute pouvait être exportée mais sa transformation avait beaucoup plus de valeur, et l'industrie était également soutenue par une forte demande intérieure.</French>
 		<German>Die europäische Erkundung der Neuen Welt führte zur Entdeckung von Steinsalzvorkommen, die schon seit der Antike gefragt waren, als Karthago Sklaven aus Britannien und Germanien für die Salzminen einfing. Der Rohstoff konnte exportiert werden, war aber verarbeitet viel wertvoller, und die Industrie wurde auch durch eine starke Binnennachfrage unterstützt.</German>
+		<Hungarian>Az Újvilág európai felfedezése során felfedezték a kősó-lelőhelyeket, amelyekre már az ókorban is nagy volt a kereslet, amikor Karthágó rabszolgákat fogott Britanniából és Germániából a sóbányák számára. A nyersanyagot exportálni lehetett, de feldolgozva sokkal értékesebb volt és az ipar erős hazai keresletet is kielégítette.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SALT_TRADER_STRATEGY</Tag>
 		<English>Colonists working in the [LINK=BUILDING_SPICE_TRADER_HOUSE]spice trader's House[\LINK] or one of its upgrades can work as [COLOR_HIGHLIGHT_TEXT]salt traders[COLOR_REVERT], and grind up [LINK=YIELD_RAW_SALT]rock salt[\LINK] to make [LINK=YIELD_SALT]salt[\LINK]. Assigning a [LINK=UNIT_SPICE_TRADER]master spice trader[\LINK] to this profession doubles the output of salt, as long as enough rock salt is available.</English>
 		<French>Les marchands de sel affinent le [COLOR_HIGHLIGHT_TEXT]sel brut[COLOR_REVERT] en [COLOR_HIGHLIGHT_TEXT]Sel alimentaire[COLOR_REVERT].</French>
 		<German>Salzhändler verarbeiten [COLOR_HIGHLIGHT_TEXT]Steinsalz[COLOR_REVERT] zu [COLOR_HIGHLIGHT_TEXT]Salt[COLOR_REVERT]. Dieser Prozess ist noch effektiver, wenn Sie dem Beruf einen [COLOR_UNIT_TEXT]Meister-Gewürzhändler[COLOR_REVERT] zuweisen.</German>
+		<Hungarian>A [LINK=BUILDING_SPICE_TRADER_HOUSE]fűszerkereskedő műhelyben[\LINK] vagy annak valamelyik továbbfejlesztésben dolgozó lakosok [COLOR_HIGHLIGHT_TEXT]sókészítőként[COLOR_REVERT] dolgozhatnak és [LINK=YIELD_RAW_SALT]kősót[\LINK] őrölhetnek, hogy [LINK=YIELD_SALT]sót[\LINK] készítsenek belőle. Egy [LINK=UNIT_SPICE_TRADER]fűszerkésztő mester[\LINK] megduplázza a só előállítását, amíg elegendő kősó áll rendelkezésre.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SCOUT</Tag>
@@ -2903,6 +2936,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Разведчик:Разведчики</Russian>
+		<Hungarian>Felderítő:Felderítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SCOUT_HELP</Tag>
@@ -2915,6 +2949,7 @@
 		<German>Späher, die Augen und Ohren einer Kolonie, suchen nach wertvollen Ressourcen und Informationen für Kolonisten. Diese isoliert lebenden Abenteurer, die als einsame Reiter in der Lage sind, weite Territorien schneller zu durchqueren als alle anderen, ziehen durchs Land, beobachten feindliche Truppen, erforschen die Eingeborenen und stolpern auch durchaus manchmal über versteckte Schätze. Eine Kolonie kann auch ohne Späher überleben, jedoch wäre es so wie ein Leben ohne Ohren und Augen: ziemlich schwierig.</German>
 		<Italian>Gli scout sono gli occhi e le orecchie della colonia, sempre alla ricerca di preziose risorse e informazioni per i propri compagni a casa. Sono cavalieri solitari, in grado di attraversare vaste distese di territorio più rapidamente di chiunque altro; questi avventurieri viaggiano attraverso la terra, osservando le truppe nemiche, esplorando i villaggi dei nativi, o scoprendo perdute riserve di tesori. Una colonia può sopravvivere senza scout, ma sarà un'esistenza come quella di un uomo senza occhi oppure orecchie: difficile.</Italian>
 		<Spanish>Los Batidores son los ojos y los oídos de cualquier colonia y buscan información y recursos valiosos para los que se han quedado en casa. Son jinetes solitarios, capaces de salvar grandes extensiones de terreno con más rapidez que nadie y se adentran en tierra para vigilar a las tropas enemigas, explorar las aldeas indígenas o encontrar tesoros perdidos. Una colonia puede sobrevivir sin contar con Batidores, pero con la misma clase de existencia que llevaría un hombre sin ojos ni oídos: difícil.</Spanish>
+		<Hungarian>A felderítők minden kolónia szemei és fülei, akik értékes forrásokat és információkat keresnek az otthoniak számára. Ezek a magányos kalandorok, akik mindenki másnál gyorsabban szelik át a hatalmas területeket, az ellenséges csapatokat figyelik, Indián falvakat kutatnak fel, vagy elveszett kincsesládákba botlanak. Egy kolónia életben maradhat felderítők nélkül is, de úgy, mintha szem és fül nélkül lenne - kihívásokkal teli életet élne.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SCOUT_STRATEGY</Tag>
@@ -2923,6 +2958,7 @@
 		<German>Mit [COLOR_UNIT_TEXT]Spähern[COLOR_REVERT] kann man die Landfelder der Karte erkunden. Einen Späher erhält man, indem man einer beliebigen menschlichen Einheit in einer Siedlung den Beruf des Spähers zuweist. Man muss dafür 50 Pferde im Lagerhaus der Siedlung zur Verfügung haben. Alternativ dazu kann man einem beliebigen Bürger, der im europäischen Heimathafen auf die Überfahrt in die Neue Welt wartet, per Doppelklick den Beruf Späher zuweisen. Die dafür notwendigen Pferde werden dabei automatisch in Europa gekauft.[PARAGRAPH:2]Der Späher ist der einzige zivile Beruf, mit dem der Angriff auf eine feindliche Einheit möglich ist. Allerdings ist die Kampfkraft von Spähern vergleichsweise gering.[PARAGRAPH:2][COLOR_UNIT_TEXT]Routinierte Späher[COLOR_REVERT] sind die Spezialisten für diesen Beruf. Bei Häuptlingsgeschenken und der Plünderung von Antiken Ruinen und Grabstätten erzielen sie bessere Ergebnisse. Routinierte Späher bekommt man in Europa, durch die Ausbildung in Schulen und manchen Indianerdörfern oder zufällig beim Erstkontakt in einem Indianersiedlung.</German>
 		<Italian>Puoi assegnare a un colono la professione di scout dalla schermata dell'insediamento. Gli scout si spostano rapidamente e sono in grado di esplorare il territorio con facilità. Prima di poter creare una simile unità devi però avere il necessario numero di cavalli.</Italian>
 		<Spanish>Podéis asignar a un Colono la profesión de Batidor en la pantalla del asentamiento. Los Batidores se desplazan rápidamente y pueden explorar el territorio salvaje con facilidad. Para poder crear una unidad de Batidores, debéis tener el número de Caballos necesario.</Spanish>
+		<Hungarian>A település képernyőjén egy lakosnak [COLOR_HIGHLIGHT_TEXT]felderítő[COLOR_REVERT] szakmát adhatsz. A felderítők gyors utazók, akik könnyedén képesek [LINK=CONCEPT_VISIBILITY]felfedezni[\LINK] a nyílt területeket. A felderítő egység létrehozásához elegendő [LINK=YIELD_LOVAK]lóval[\LINK] és [LINK=YIELD_BAKERY_GOODS]ellátmánnyal[\LINK] kell rendelkezned. A [LINK=UNIT_SCOUT]tapasztalt felderítők[\LINK] mesterei a felderítésnek és jobb eredményeket érnek el, amikor [LINK=IMPROVEMENT_GOODY_HUT]temetkezési helyeket[\LINK] vagy [LINK=IMPROVEMENT_GOODY_HUT2]ősi romokat[\LINK] tárnak fel, vagy amikor [LINK=CONCEPT_NATIVES]Indián falvakat[\LINK] látogatnak meg.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SEAL_HUNTER</Tag>
@@ -2952,6 +2988,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Охотник на тюленей:Охотники на тюленей</Russian>
+		<Hungarian>Fókavadász:Fókavadász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SEAL_HUNTER_HELP</Tag>
@@ -2962,12 +2999,14 @@
 		<English>Indigenous North Americans in the New World have been hunting seals for at least 4,000 years. In the Inuit culture when a boy killed his first seal a feast was held. European fishermen first began hunting seals off of the coasts of Newfoundland, Labrador and the Gulf of St. Lawrence beginning in the 1500s. Large-scale commercial seal hunting in this region started in 1723 with the Newfoundland seal hunt, which became an annual event that expanded rapidly near the turn of the 18th century.</English>
 		<French>La chasse aux phoques, traditionnelle ou commerciale, est pratiquée dans plusieurs pays, principalement au Canada, au Groenland et en Namibie, dans le but d'en récupérer principalement la fourrure mais aussi la viande, la graisse (ou l'huile) et les os.</French>
 		<German>[COLOR_UNIT_TEXT]Walrösser[COLOR_REVERT] und [COLOR_UNIT_TEXT]Robben[COLOR_REVERT] wurden schon sehr bald nach der Entdeckung der Neuen Welt exzessiv gejagt. Die teuren und extrem hochwertigen Felle und die sehr teuren Walross-Stosszähne, das Walross-Elfenbein, machten deren Jagd extrem lukrativ. Aber auch das Fleisch und die großen Fettmengen waren als Nahrung sehr geschätzt. An vielen Küsten der Neuen Welt wurden sie für Jahrhunderte ausgerottet und kehren erst in den letzten Jahrzehnten an manchen Stellen wieder zurück.</German>
+		<Hungarian>Az észak-amerikai őslakosok az Újvilágban legalább 4000 éve vadásznak fókákra. Az inuit kultúrában, amikor egy fiú megölte első fókáját, lakomát rendeztek. Az európai halászok az 1500-as évektől kezdve kezdtek el fókára vadászni Új-Fundland, Labrador és a Szent Lőrinc-öböl partjainál. A nagyszabású kereskedelmi fókavadászat ebben a régióban 1723-ban kezdődött az új-fundlandi fókavadászattal, amely a 18. század fordulója környékén gyorsan terjedő, évente megrendezett eseménnyé vált.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SEAL_HUNTER_STRATEGY</Tag>
 		<English>[COLOR_HIGHLIGHT_TEXT]Seal hunters[COLOR_REVERT] kayak along the coast to provide their fellow citizens with [LINK=YIELD_FOOD]food[\LINK] and to acquire the valuable [LINK=YIELD_FUR]furs[\LINK]. Assigning a colonist to work a sea tile with bonus [LINK=BONUS_SEALS]seals[\LINK] or [LINK=BONUS_WALRUSS]walruses[\LINK] will automatically make them a seal hunter. If an [LINK=UNIT_SEALS_HUNTER]expert seal hunter[\LINK] is assigned to this profession, you will receive an increased amount of fur and food.[PARAGRAPH:2]For more information about methods of food production, see [LINK=CONCEPT_FOOD]Food[\LINK].</English>
 		<French>Les [COLOR_UNIT_TEXT]chasseurs de phoques aguerris[COLOR_REVERT] sont les maîtres des côtes. Ils peuvent exploiter les bonus [LINK=BONUS_SEALS]phoques[\LINK] et [LINK=BONUS_WALRUSS]morses[\LINK] avec beaucoup plus d'efficacité pour produire de la [COLOR_HIGHLIGHT_TEXT]fourrure[COLOR_REVERT].</French>
 		<German>Robbenjäger jagen entlang der Küste und auf dem ewigen Eis, um ihre Mitbürger mit [LINK=YIELD_FOOD]Nahrung[\LINK] zu versorgen und wertvolle [LINK=YIELD_FUR]Felle[\LINK] zu erbeuten. Wird ein Kolonist der Arbeit auf einer Bonusressource [LINK=BONUS_SEALS]Robben[\LINK] oder [LINK=BONUS_WALRUSS]Walrösser[\LINK]zugewiesen, so wird er automatisch Robbenjäger. Wenn dieser Beruf von einem [LINK=UNIT_SEALS_HUNTER]Erfahrenen Robbenjäger[\LINK] ausgeübt wird, verdoppelt sich die Ausbeute an [COLOR_HIGHLIGHT_TEXT]Fellen[COLOR_REVERT].</German>
+		<Hungarian>[COLOR_HIGHLIGHT_TEXT]Fókavadászok[COLOR_REVERT] kajakoznak a part mentén, hogy polgártársaikat [LINK=YIELD_FOOD]élelemmel[\LINK] lássák el és megszerezzék az értékes [LINK=YIELD_FUR]prémeket[\LINK]. Ha egy telepes egy [LINK=BONUS_SEALS]fókák[\LINK] vagy [LINK=BONUS_WALRUSS]rozmárok[\LINK] bónusszal rendelkező tengeri mezőn dolgozik, automatikusan fókavadásszá válik. Ha egy [LINK=UNIT_SEALS_HUNTER]tapasztalt fókavadász[\LINK] végzi ezt a munkát, akkor megnövelt mennyiségű prémet és élelmet ad.[PARAGRAPH:2]Az élelemtermelés módszereiről bővebben lásd az [LINK=CONCEPT_FOOD]Élelem[\LINK] fejezetet.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SHEPHERD</Tag>
@@ -2993,6 +3032,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Пастух (овцы):Пастухи (овцы)</Russian>
+		<Hungarian>Juhász:Juhász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SHEPHERD_HELP</Tag>
@@ -3005,12 +3045,14 @@
 		<German>Ein erfahrener Züchter muss in allen Belangen bewandert sein, die Pferde betreffen. Vom Zähmen wilder Mustangs bis zum Beschlagen der jüngsten Fohlen - ein Züchter ist stets Pfleger, Paarvermittler, Arzt und strenger Lehrmeister in einer Person. Vielleicht ist es der Umstand, daß sie mit lebenden, atmenden, ausgelassenen Tieren arbeiten, dem Züchter ihre Cowboy-Mentalität voller rauen Selbstvertrauens verdanken. Doch ohne einen Züchter, der eine stete Versorgung mit Pferden sichert, kann eine Kolonie unmöglich ihr volles Potential ausschöpfen.</German>
 		<Italian>Un abile allevatore conosce tutto quello che concerne i cavalli. Dal domare i selvaggi mustang al ferrare i giovani puledri, l'allevatore è sia custode che sensale, dottore e domatore. Forse è il fatto di lavorare con creature viventi e briose che dà agli allevatori quello spirito di rude fiducia in se stessi tipico dei "cowboy". Ma senza un allevatore per produrre cavalli, una colonia non ha possibilità di raggiungere il proprio massimo potenziale.</Italian>
 		<Spanish>Un Ranchero habilidoso es un maestro en todo lo relativo a los caballos. Desde domar a sementales salvajes hasta herrar a los potrillos más jóvenes, el hábil Ranchero hace de todo: de cuidador y criador, de veterinario y domador. Los Rancheros tienen esa mirada de "vaquero" duro y seguro de sí mismo quizá debido al hecho de que trabajan con seres vivos, que respiran y tienen un carácter fuerte. Pero, sin un Ranchero que le proporcionase Caballos, una colonia posiblemente no podría alcanzar todo su potencial.</Spanish>
+		<Hungarian>Egy tapasztalt állattenyésztő megérti az állatokat. A nyájak terelésétől a bárányok szüléséig a gyakorlott állattenyésztő egyszerre gondozó és háziasító, orvos és vezető. Talán éppen az a tény, hogy munkájuk a bibliai időkre és azon túlra nyúlik vissza, adja a pásztorok csendes magabiztosságát. A gyapjút és birkahúst biztosító tanyasi gazda nélkül egy telep nem tudja teljes mértékben kibontakoztatni a benne rejlő lehetőségeket.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SHEPHERD_STRATEGY</Tag>
 		<English>When assigning a citizen to work a hills tile, you may have your colonist adopt the [COLOR_HIGHLIGHT_TEXT]shepherd[COLOR_REVERT] profession, which will provide your colony with flocks of [LINK=YIELD_SHEEP]sheep[\LINK]. By assigning an [LINK=UNIT_RANCHER]expert rancher[\LINK] to this profession, your meadows will be dotted with sheep. Note, however, that you can only breed sheep when some sheep are already present in a colony.[PARAGRAPH:2]For more information about raising livestock, see [LINK=CONCEPT_CATTLE_OR_SHEEP_BREEDING]Breeding Horses, Cattle or Sheep[\LINK]</English>
 		<French>En assignant un citoyen à travailler sur une colline ou une montagne, vous pouvez choisir le profession de [COLOR_HIGHLIGHT_TEXT]berger[COLOR_REVERT]. Celle-ci permet de produire du [COLOR_HIGHLIGHT_TEXT]mouton[COLOR_REVERT]. Les [COLOR_HIGHLIGHT_TEXT]maîtres éleveurs[COLOR_REVERT] produisent deux fois plus de moutons que les autres colons.</French>
 		<German>Auf Hügel-Geländefeldern ([LINK=TERRAIN_GRASS]Grasland[\LINK, [LINK=TERRAIN_PLAINS]Ebene[\LINK], [LINK=TERRAIN_PRAIRIE]Prärie[\LINK], [LINK=TERRAIN_SAVANNAH]Savanne[\LINK]) können Sie [LINK=YIELD_SHEEP]Schafe[\LINK] züchten, wenn der Kolonist, der sie bearbeitet dem Beruf [COLOR_HIGHLIGHT_TEXT]Schafhirte[COLOR_REVERT] angehört. Schafherden können vergrößert werden, indem man einen [LINK=UNIT_HERDER]erfahrenen Hirten[\LINK] mit der Aufgabe betraut.</German>
+		<Hungarian>Amikor egy lakost egy dombos területre küldesz dolgozni, akkor lehet [COLOR_HIGHLIGHT_TEXT]pásztor[COLOR_REVERT], aki a kolóniádat [LINK=YIELD_SHEEP]juhokkal[\LINK] látja el. Ha egy [LINK=UNIT_RANCHER]tapasztalt állattenyésztő[\LINK] végzi ezt a munkát, akkor a rétjeidet birkák fogják tarkítani. Vedd azonban figyelembe, hogy csak akkor tudsz juhot tenyészteni, ha már van néhány juh a telepeden.[PARAGRAPH:2]Az állattenyésztéssel kapcsolatos további információkért lásd: [LINK=CONCEPT_CATTLE_OR_SHEEP_BREEDING]Ló, Marha és Juhtenyésztés[\LINK].</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SILVER_MINER</Tag>
@@ -3040,6 +3082,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Рудокоп (серебро):Рудокопы (серебро)</Russian>
+		<Hungarian>Ezüstbányász:Ezüstbányász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SILVER_MINER_HELP</Tag>
@@ -3052,6 +3095,7 @@
 		<German>Die schiere Menge an verfügbarem Silber in der Neuen Welt hat aus dem Silberabbau ein äußerst lukratives Geschäft gemacht. Es ist jedoch auch eine erstaunlich gefährliche Angelegenheit. Doch in den Händen eines erfahrenen Silberschürfers können die Gefahren stark reduziert werden. Er installiert Streben und erweitert das Ventilationssystem, so dass die Minenarbeiter im Inneren lange und produktiv arbeiten können.</German>
 		<Italian>L'incredibile quantità di argento disponibile nel Nuovo Mondo ne rese l'estrazione un affare davvero proficuo e incredibilmente pericoloso. Grazie a un abile minatore d'argento, però, i pericoli potevano essere notevolmente ridotti mettendo puntelli, espandendo i sistemi di ventilazione, in modo che i minatori potessero contare su vite lunghe e produttive.</Italian>
 		<Spanish>El gran volumen de Plata que había disponible en el Nuevo Mundo hizo que la minería de este metal fuera un negocio provechoso en extremo. También era peligroso en extremo. Pero en manos de un Minero de plata habilidoso, los peligros se podían reducir mucho poniendo apuntalamientos y ampliando los sistemas de ventilación, de manera que los mineros pudieran tener una vida larga y productiva.</Spanish>
+		<Hungarian>Az Újvilágban bőségesen rendelkezésre álló ezüst rendkívül jövedelmező üzletággá tette az ezüstbányászatot. Ugyanakkor elképesztően veszélyes is volt. Egy tapasztalt ezüstbányász kezében azonban a veszélyek nagymértékben csökkenthetők voltak. A bányátulajdonosok hosszú és gazdag életet élhettek, ezért merevítőket és szellőztető rendszereket építettek ki, hogy a bányászok hosszú és termékeny életet élhessenek.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SILVER_MINER_STRATEGY</Tag>
@@ -3060,6 +3104,7 @@
 		<German>[COLOR_HIGHLIGHT_TEXT]Silberschürfer[COLOR_REVERT] können Ihnen hübsche Gewinne bescheren. [LINK=YIELD_SILVER]Silber[\LINK] kann nur auf Geländefeldern mit den Bonusressourcen [LINK=BONUS_SILVER]Silbervorkommen[\LINK] oder [LINK=BONUS_MINERALS]Mineralressourcen[\LINK] abgebaut werden. Es kann nicht weiterverarbeitet werden, erzielt aber beim Verkauf einen hohen Preis. Verkauft man viel Silber in Europa, fällt der Preis allerdings rascher als bei jeder anderen Ware. Wenn ein [LINK=UNIT_PROSPECTOR]Erfahrener Schürfer[\LINK] dem Beruf des Silberschürfers zugewiesen wird, verdoppelt das den geförderten Silberertrag.</German>
 		<Italian>I [COLOR_HIGHLIGHT_TEXT]minatori d'argento[COLOR_REVERT] fanno una sola cosa: ricchezza. L'[LINK=YIELD_SILVER]argento[\LINK] può essere estratto solo sulle tessere con i bonus [LINK=BONUS_SILVER]depositi d'argento[\LINK] o [LINK=BONUS_MINERALS]risorse minerali[\LINK] e non può essere trasformato in altro. Tuttavia può essere venduto immediatamente ad un prezzo elevato. Se si vende molto argento in Europa, tuttavia, il prezzo scende più rapidamente che per qualsiasi altra merce. Assegnando un [LINK=UNIT_PROSPECTOR]minatore d'argento esperto[\LINK] a questa professione otterrai una maggiore quantità di questo brillante minerale!</Italian>
 		<Spanish>Los [COLOR_HIGHLIGHT_TEXT]mineros de plata[COLOR_REVERT] sólo hacen una cosa: generar beneficios. La [LINK=YIELD_SILVER]plata[\LINK] sólo se puede extraer en las baldosas con las bonificaciones [LINK=BONUS_SILVER]depósitos de plata[\LINK] o [LINK=BONUS_MINERALS]recursos minerales[\LINK] y no se puede procesar en ninguna otra cosa. Sin embargo, se puede vender inmediatamente a un precio elevado. Sin embargo, si se vende mucha plata en Europa, el precio cae más rápidamente que el de cualquier otra mercancía. Asignar a un [LINK=UNIT_PROSPECTOR]minero de plata experto[\LINK] a este puesto generará un montón del preciado metal.</Spanish>
+		<Hungarian>Az [COLOR_HIGHLIGHT_TEXT]ezüstbányászok[COLOR_REVERT] csak egy dolgot csinálnak: profitot termelnek. [LINK=YIELD_SILVER]Ezüst[\LINK] csak az [LINK=BONUS_SILVER]ezüst lelőhelyek[\LINK] vagy [LINK=BONUS_MINERALS]ásványok[\LINK] bónuszokkal rendelkező mezőkön bányászható és nem lehet tovább feldolgozni. Azonnal eladható azonban magas áron. Ha azonban sok ezüstöt adsz el Európában, az ára gyorsabban esik, mint bármely más nyersanyagé. Ha egy [LINK=UNIT_PROSPECTOR]tapasztalt aranyásót[\LINK] bízol meg ezzel a feladattal, sokkal több ezüstöt kapsz!</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SPICE_TRADER</Tag>
@@ -3089,6 +3134,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Производитель специй:Производители специй</Russian>
+		<Hungarian>Fűszerkészítő:Fűszerkészítő</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_SPICE_TRADER_HELP</Tag>
@@ -3103,6 +3149,7 @@
 		<English>Colonists working in the [LINK=BUILDING_SPICE_TRADER_HOUSE]spice trader's house[\LINK] or one of its upgrades can work as [COLOR_HIGHLIGHT_TEXT]spice traders[COLOR_REVERT], and process [LINK=YIELD_RED_PEPPER]red pepper[\LINK] into [LINK=YIELD_SPICES]spices[\LINK]. Assigning a [LINK=UNIT_SPICE_TRADER]master spice trader[\LINK] to this profession doubles the spice output, as long as enough red pepper is available.</English>
 		<French>Les épiciers sèchent du [COLOR_HIGHLIGHT_TEXT]piment[COLOR_REVERT] pour le transformer en [COLOR_HIGHLIGHT_TEXT]épices[COLOR_REVERT]</French>
 		<German>Gewürzhändler trocknen [COLOR_HIGHLIGHT_TEXT]Roten Pfeffer[COLOR_REVERT] zu [COLOR_HIGHLIGHT_TEXT]Gewürzen[COLOR_REVERT]. Dieser Prozess ist noch effektiver, wenn Sie dem Beruf einen [COLOR_UNIT_TEXT]Meister-Gewürzhändler[COLOR_REVERT] zuweisen.</German>
+		<Hungarian>A [LINK=BUILDING_SPICE_TRADER_HOUSE]fűszerkereskedő műhelyben[\LINK] vagy valamelyik továbbfejlesztésben dolgozó lakosok [COLOR_HIGHLIGHT_TEXT]fűszerkészítőként[COLOR_REVERT] dolgozhatnak és [LINK=YIELD_RED_PEPPER]chilipaprikát[\LINK] dolgozhatnak fel [LINK=YIELD_SPICES]fűszerré[\LINK]. Ha egy [LINK=UNIT_SPICE_TRADER]fűszerkészítő mestert[\LINK] végzi ezt a munkát, akkor megduplázódik a fűszertermelés, amíg elegendő chilipaprika áll rendelkezésre.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_STATESMAN</Tag>
@@ -3132,6 +3179,7 @@
 			<Plural>0:1</Plural>
 		</Spanish>
 		<Russian>Политик:Политики</Russian>
+		<Hungarian>Államférfi:Államférfi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_STATESMAN_HELP</Tag>
@@ -3144,6 +3192,7 @@
 		<German>Man braucht Jahre, um das Wissen, die Kontakte und die rhetorischen Fähigkeiten zu erlangen, die man benötigt, um ein erfolgreicher Staatsmann zu sein. Das Wissen über das Gesetz und juristische Vorgänge macht sie unerlässlich, um Ordnung und Disziplin in einer wachsenden Kolonie aufrechtzuerhalten. Außerdem machen ihre Stärke, ihre Leidenschaft und ihre Fähigkeiten als Redner sie zu einer mächtigen Waffe für eine Kolonie, die darauf aus ist, eine eigenständige Nation zu werden.</German>
 		<Italian>Ci vogliono anni per acquisire la conoscenza, i contatti e l'abilità retorica per diventare uno statista di successo. La conoscenza della legge e dei procedimenti legali rende gli statisti cruciali per il mantenimento dell'ordine e della disciplina in una colonia in crescita. Inoltre la loro forza, passione e abilità come oratori li rendono potenti armi per una colonia che vuole trasformarsi in nazione.</Italian>
 		<Spanish>Cuesta años conseguir el conocimiento, los contactos y la capacidad retórica necesarios para ser un Estadista de éxito. Su conocimiento de las normas y de los procedimientos legales hace que sean cruciales para mantener el orden y la disciplina en una colonia creciente. Además, su fuerza, su pasión y su habilidad como oradores los convierte en armas poderosas para un asentamiento que desee independizarse.</Spanish>
+		<Hungarian>Évekbe telik, amíg valaki megszerezheti a tudást, a kapcsolatokat és a retorikai képességeket ahhoz, hogy sikeres államférfi legyen. A jog és a jogi eljárások ismerete döntő fontosságúvá teszi őket a rend és a fegyelem fenntartásában egy növekvő gyarmaton. Erősségük, szenvedélyük és szónoki képességeik erős fegyverré teszik őket egy olyan gyarmat számára, amely saját nemzetté kíván válni.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_STATESMAN_STRATEGY</Tag>
@@ -3152,6 +3201,7 @@
 		<German>In [COLOR_BUILDING_TEXT]Gemeindehaus[COLOR_REVERT], [COLOR_BUILDING_TEXT]Stadthalle[COLOR_REVERT], [COLOR_BUILDING_TEXT]Rathaus[COLOR_REVERT] und [COLOR_BUILDING_TEXT]Regierungspalast[COLOR_REVERT] können Bürger im Beruf des [COLOR_HIGHLIGHT_TEXT]Staatsmannes[COLOR_REVERT] arbeiten und [COLOR_HIGHLIGHT_TEXT]Freiheitsglocken[COLOR_REVERT] herstellen. [COLOR_BUILDING_TEXT]Druckerpresse[COLOR_REVERT] und [COLOR_BUILDING_TEXT]Zeitung[COLOR_REVERT] geben Aufschläge auf die Produktion. Freiheitsglocken sind eine virtuelle Ware, die die [COLOR_HIGHLIGHT_TEXT]Rebellische Stimmung[COLOR_REVERT] steigen lässt und zudem Politikpunkte für Gründerväter erzeugt. Der Regierungspalast gewährt außerdem Einheiten, die auf dem zentralen Stadtfeld postiert sind, einen Heilbonus. [COLOR_UNIT_TEXT]Weise Staatsmänner[COLOR_REVERT] erzeugen doppelt so viele Freiheitsglocken wie normale Bürger.</German>
 		<Italian>Ogni colono mandato a lavorare in [COLOR_BUILDING_TEXT]municipio[COLOR_REVERT] assumerà la professione di statista, aumentando il numero di [COLOR_HIGHLIGHT_TEXT]campane della libertà[COLOR_REVERT] generate dalla colonia. Assegnando lo stesso lavoro a uno [COLOR_UNIT_TEXT]statista anziano[COLOR_REVERT] aumenterai notevolmente il numero di [COLOR_HIGHLIGHT_TEXT]campane della libertà[COLOR_REVERT] create dall'insediamento.</Italian>
 		<Spanish>Cualquier Colono al que se le destine a trabajar en un [COLOR_BUILDING_TEXT]Ayuntamiento[COLOR_REVERT] adoptará la profesión de Estadista, que aumenta el número de [COLOR_HIGHLIGHT_TEXT]Campanas de la libertad[COLOR_REVERT] que genera la colonia. Asignar a un [COLOR_UNIT_TEXT]Estadista mayor[COLOR_REVERT] aumentará sustancialmente la cantidad de [COLOR_HIGHLIGHT_TEXT]Campanas de la libertad[COLOR_REVERT] creadas en el asentamiento.</Spanish>
+		<Hungarian>Bármelyik lakos, akit a [LINK=BUILDING_VILLAGEHALL]községháza[\LINK] vagy annak egyik továbbfejlesztésébe dolgozik, [COLOR_HIGHLIGHT_TEXT]államférfi[COLOR_REVERT] lesz, aki növeli a kolóniád által termelt [LINK=YIELD_BELLS]szabadságharangok[\LINK] számát. Egy [LINK=UNIT_STATESMAN]tapasztalt államférfi[\LINK] kijelölése jelentősen növeli a településed által létrehozott [COLOR_HIGHLIGHT_TEXT]szabadságharangok[COLOR_REVERT] számát.[PARAGRAPH:2]A szabadságharangokról további információkat a [LINK=CONCEPT_REBEL_SENTIMENT]Lázadó Hangulat[\LINK] fejezetben találsz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_PROFESSION_STONECUTTER</Tag>
