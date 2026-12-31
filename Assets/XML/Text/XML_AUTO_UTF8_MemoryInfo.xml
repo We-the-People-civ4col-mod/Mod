@@ -9,6 +9,7 @@
 		<Italian>"Hai accettato di aiutarci in tempi di guerra."</Italian>
 		<Spanish>"Accedisteis a venir en nuestra ayuda en tiempos de guerra."</Spanish>
 		<Russian>"Вы согласились прийти нам на помощь в военное время."</Russian>
+		<Hungarian>"Beleegyeztél, hogy háború idején a segítségünkre sietsz."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_ACCEPTED_STOP_TRADING</Tag>
@@ -19,6 +20,7 @@
 		<Italian>"Avete accettato di interrompere il commercio con il nostro peggior nemico."</Italian>
 		<Spanish>"Accedisteis a dejar de comerciar con nuestro peor enemigo."</Spanish>
 		<Russian>"Вы согласились прекратить торговать с нашим злейшим врагом."</Russian>
+		<Hungarian>"Beleegyeztél, hogy abbahagyod a kereskedést a legrosszabb ellenségünkkel."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_ACCEPT_DEMAND</Tag>
@@ -29,6 +31,7 @@
 		<Italian>"Ci hai donato dei tributi."</Italian>
 		<Spanish>"Nos disteis un tributo."</Spanish>
 		<Russian>"Вы отдали то, что от вас требовали."</Russian>
+		<Hungarian>"Sarcot fizettél nekünk."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_CANCELLED_OPEN_BORDERS</Tag>
@@ -39,6 +42,7 @@
 		<Italian>"Hai annullato il nostro accordo di diritto di passaggio!"</Italian>
 		<Spanish>"¡Cancelasteis nuestro acuerdo de apertura de fronteras!"</Spanish>
 		<Russian>"Вы отменили наше соглашение об открытых границах!"</Russian>
+		<Hungarian>"Felmondtad a nyitott határok megállapodásunkat!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_DECLARED_WAR</Tag>
@@ -49,6 +53,7 @@
 		<Italian>"Ci hai dichiarato guerra!"</Italian>
 		<Spanish>"¡Nos declarasteis la guerra!"</Spanish>
 		<Russian>"Вы объявили нам войну!"</Russian>
+		<Hungarian>"Hadat üzentél nekünk!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_DECLARED_WAR_ON_FRIEND</Tag>
@@ -59,6 +64,7 @@
 		<Italian>"Hai dichiarato guerra a un nostro amico!"</Italian>
 		<Spanish>"¡Declarasteis la guerra a nuestros amigos!"</Spanish>
 		<Russian>"Вы объявили войну нашим друзьям!"</Russian>
+		<Hungarian>"Hadat üzentél a barátunknak!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_DENIED_JOIN_WAR</Tag>
@@ -69,6 +75,7 @@
 		<Italian>"Vi siete rifiutati di aiutarci durante la guerra."</Italian>
 		<Spanish>"¡Os negasteis a ayudarnos en tiempos de guerra!"</Spanish>
 		<Russian>"Вы отказались помочь нам во время войны!"</Russian>
+		<Hungarian>"Nem segítettél nekünk háború idején!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_DENIED_STOP_TRADING</Tag>
@@ -79,6 +86,7 @@
 		<Italian>"Vi siete rifiutati di interrompere il commercio con il nostro peggior nemico."</Italian>
 		<Spanish>"Os negasteis a dejar de comerciar con nuestro peor enemigo."</Spanish>
 		<Russian>"Вы отказались прекратить торговлю с нашим злейшим врагом."</Russian>
+		<Hungarian>"Nem voltál hajlandó abbahagyni a kereskedést a legrosszabb ellenségünkkel."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_EVENT_BAD_TO_US</Tag>
@@ -89,6 +97,7 @@
 		<Italian>"Gli eventi passati ci hanno dimostrato la tua buona natura."</Italian>
 		<Spanish>"Los acontecimientos pasados nos han demostrado vuestra maldad."</Spanish>
 		<Russian>"Прошлые события показали нам твою истинную сущность."</Russian>
+		<Hungarian>"A múltbéli események bebizonyították számunkra a rossz természetedet."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_EVENT_GOOD_TO_US</Tag>
@@ -99,6 +108,7 @@
 		<Italian>"Gli eventi passati ci hanno dimostrato la tua buona natura."</Italian>
 		<Spanish>"Los acontecimientos pasados nos han demostrado vuestra bondad."</Spanish>
 		<Russian>"Прошлые события показали нам ваш добрый характер."</Russian>
+		<Hungarian>"A múltbeli események bebizonyították számunkra a jó természetedet."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_GIVE_HELP</Tag>
@@ -109,6 +119,7 @@
 		<Italian>"Ci hai aiutati."</Italian>
 		<Spanish>"Nos ayudasteis."</Spanish>
 		<Russian>"Вы помогли нам."</Russian>
+		<Hungarian>"Segítettél nekünk."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_HIRED_TRADE_EMBARGO</Tag>
@@ -119,6 +130,7 @@
 		<Italian>"Hai negoziato un embargo contro di noi!"</Italian>
 		<Spanish>"¡Habéis negociado un embargo comercial contra nosotros!"</Spanish>
 		<Russian>"Вы договорились о торговом эмбарго против нас!"</Russian>
+		<Hungarian>"Kereskedelmi embargót tárgyaltál meg ellenünk!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_HIRED_WAR_ALLY</Tag>
@@ -129,6 +141,7 @@
 		<Italian>"Hai portato in guerra un alleato contro di noi!"</Italian>
 		<Spanish>"¡Habéis traído a un aliado de guerra contra nosotros!"</Spanish>
 		<Russian>"Вы заключили военный союз против нас!"</Russian>
+		<Hungarian>"Háborús szövetségest hoztál ellenünk!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_LIBERATED_CITIES</Tag>
@@ -139,6 +152,7 @@
 		<Italian>"Hai liberato i nostri insediamenti"</Italian>
 		<Spanish>"Habéis liberado nuestros asentamientos"</Spanish>
 		<Russian>"Вы освободили наши поселения!"</Russian>
+		<Hungarian>"Felszabadítottad a településeinket!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_MADE_DEMAND</Tag>
@@ -149,6 +163,7 @@
 		<Italian>"Hai fatto una richiesta arrogante!"</Italian>
 		<Spanish>"¡Nos hicisteis una exigencia arrogante!"</Spanish>
 		<Russian>"Вы выдвинули высокомерное требование!"</Russian>
+		<Hungarian>"Arrogáns követelést tettél!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_MADE_DEMAND_RECENT</Tag>
@@ -159,6 +174,7 @@
 		<Italian>"Recentemente hai fatto una richiesta arrogante!"</Italian>
 		<Spanish>"¡Hace poco nos hicisteis una exigencia arrogante!"</Spanish>
 		<Russian>"Недавно вы выдвигали наглые требования!"</Russian>
+		<Hungarian>"Nemrég arrogáns követelést tettél!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_MISSIONARY_FAIL</Tag>
@@ -169,6 +185,7 @@
 		<Italian>"I tuoi missionari hanno insultato i nostri Spiriti!"</Italian>
 		<Spanish>"¡Tus misioneros han insultado a nuestros antepasados!"</Spanish>
 		<Russian>"Ваши миссионеры оскорбили наших Духов!"</Russian>
+		<Hungarian>"A misszionáriusaid megsértették a lelkünket!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_RAZED_CITY</Tag>
@@ -179,6 +196,7 @@
 		<Italian>"Hai razziato uno dei nostri insediamenti!"</Italian>
 		<Spanish>"¡Habéis arrasado uno de nuestros asentamientos!"</Spanish>
 		<Russian>"Вы разрушили одно из наших поселений!"</Russian>
+		<Hungarian>"Leromboltad az egyik településünket!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_REFUSED_HELP</Tag>
@@ -189,6 +207,7 @@
 		<Italian>"Avete rifiutato di aiutarci!"</Italian>
 		<Spanish>"¡Os negasteis a ayudarnos!"</Spanish>
 		<Russian>"Вы отказались помочь нам!"</Russian>
+		<Hungarian>"Nem voltál hajlandó segíteni nekünk!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_REFUSED_TAX</Tag>
@@ -199,6 +218,7 @@
 		<Italian>"Ti sei rifiutato di baciarmi l'anello!"</Italian>
 		<Spanish>"¡Os negasteis a besar mi anillo!"</Spanish>
 		<Russian>"Ты отказался поцеловать мое кольцо!"</Russian>
+		<Hungarian>"Nem voltál hajlandó megcsókolni a gyűrűmet!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_REJECTED_DEMAND</Tag>
@@ -209,6 +229,7 @@
 		<Italian>"Avete rifiutato di donarci dei tributi!"</Italian>
 		<Spanish>"¡Os negasteis a darnos un tributo!"</Spanish>
 		<Russian>"Вы отказались платить нам дань!"</Russian>
+		<Hungarian>"Megtagadtad, hogy sarcot adj nekünk!"</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_REVENGE_TAKEN</Tag>
@@ -219,6 +240,7 @@
 		<Italian>"Abbiamo avuto la nostra vendetta."</Italian>
 		<Spanish>"Nos hemos vengado."</Spanish>
 		<Russian>"Мы отомстили."</Russian>
+		<Hungarian>"Bosszút álltunk."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_STOPPED_TRADING</Tag>
@@ -229,6 +251,7 @@
 		<Italian>"Hai smesso di commerciare con noi."</Italian>
 		<Spanish>"Dejasteis de comerciar con nosotros."</Spanish>
 		<Russian>"Вы перестали торговать с нами."</Russian>
+		<Hungarian>"Abbahagytad velünk a kereskedést."</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_MEMORY_STOPPED_TRADING_RECENT</Tag>
@@ -239,5 +262,6 @@
 		<Italian>"Di recente hai interrotto il commercio con noi!"</Italian>
 		<Spanish>"Hace poco dejasteis de comerciar con nosotros."</Spanish>
 		<Russian>"Недавно вы прекратили торговлю с нами!"</Russian>
+		<Hungarian>"Nemrég abbahagytad velünk a kereskedést!"</Hungarian>
 	</TEXT>
 </Civ4GameText>
