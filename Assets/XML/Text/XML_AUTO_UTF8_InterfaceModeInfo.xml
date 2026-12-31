@@ -8,6 +8,7 @@
 		<German>Eingabemodus Weltkarte</German>
 		<Italian>Modalità 'Comandi globali'</Italian>
 		<Spanish>Modo Datos globales</Spanish>
+		<Hungarian>Földgömb Beviteli Mód</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GLOBELAYER_INPUT_HELP</Tag>
@@ -22,6 +23,7 @@
 		<Italian>Modalità 'Vai'</Italian>
 		<Spanish>Modo Ir a</Spanish>
 		<Russian>Идти к выбранной точке</Russian>
+		<Hungarian>Menj Oda</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GO_TO_ALL</Tag>
@@ -32,6 +34,7 @@
 		<Italian>Modalità 'Vai' (tutte le unità)</Italian>
 		<Spanish>Modo Ir a (todas las unidades)</Spanish>
 		<Russian>Идти к выбранной точке (все юниты)</Russian>
+		<Hungarian>Menj Oda (Minden Egység)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GO_TO_ALL_HELP</Tag>
@@ -42,6 +45,7 @@
 		<Italian>Ordina a tutte le unità attualmente sulla casella selezionata di muoversi</Italian>
 		<Spanish>Ordena moverse a todas las unidades de la casilla seleccionada actualmente.</Spanish>
 		<Russian>Приказать всем юнитам на этой клетке двигаться в указанную точку</Russian>
+		<Hungarian>Az aktuálisan kiválasztott egység mezőjén lévő összes egység mozgatása</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GO_TO_HELP</Tag>
@@ -52,6 +56,7 @@
 		<Italian>Ordina all'unità selezionata di muoversi su una casella</Italian>
 		<Spanish>Ordena a la unidad seleccionada que se mueva hasta una casilla.</Spanish>
 		<Russian>Приказать выбранному юниту двигаться в указанную точку</Russian>
+		<Hungarian>A kiválasztott egységet egy adott mezőre küldi.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GO_TO_TYPE</Tag>
@@ -62,6 +67,7 @@
 		<Italian>Modalità 'Vai' (unità dello stesso tipo)</Italian>
 		<Spanish>Modo Ir a (mismo tipo de unidad)</Spanish>
 		<Russian>Идти к выбранной точке (все юниты этого типа)</Russian>
+		<Hungarian>Menj Oda (Egyforma Egység)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GO_TO_TYPE_HELP</Tag>
@@ -72,6 +78,7 @@
 		<Italian>Ordina a tutte le unità dello stesso tipo di quella selezionata di muoversi</Italian>
 		<Spanish>Ordena moverse a todas las unidades del tipo seleccionado actualmente.</Spanish>
 		<Russian>Приказать всем юнитам данного типа на этой клетке двигаться в указанную точку</Russian>
+		<Hungarian>A kiválasztott egység típusával egyező összes egységet mozgatja.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GRIP</Tag>
@@ -81,6 +88,7 @@
 		<German>Grip-Modus</German>
 		<Italian>Modalità rotazione</Italian>
 		<Spanish>Modo Agarre</Spanish>
+		<Hungarian>Forgatás</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_GRIP_HELP</Tag>
@@ -94,6 +102,7 @@
 		<German>Mitspieler anpingen</German>
 		<Italian>Lascia un segnale ai compagni di squadra</Italian>
 		<Spanish>Señalar a los compañeros</Spanish>
+		<Hungarian>Csapattárs Pingelése</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_PING_HELP</Tag>
@@ -114,6 +123,7 @@
 		<French>Mode Route vers... (meilleure version disponible)</French>
 		<German>Straße nach-Modus (Bester verfügbarer Straßentyp)</German>
 		<Russian>Строить дорогу до точки ([COLOR_HIGHLIGHT_TEXT]вымощенная камнем дорога[COLOR_REVERT])</Russian>
+		<Hungarian>Útépítés Mód (legjobb elérhető)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_ROUTE_TO_HELP</Tag>
@@ -122,6 +132,7 @@
 		<French>Construire la route la plus évoluée jusqu'à la case choisie.</French>
 		<German>Befehlen Sie der Einheit, Straßen (des besten verfügbaren Straßentyps) bis zum gewählten Geländefeld zu bauen.</German>
 		<Russian>Приказывает юниту строить [COLOR_HIGHLIGHT_TEXT]вымощенную камнем дорогу[COLOR_REVERT] к выбранной клетке</Russian>
+		<Hungarian>Az egység a legmagasabb szintű utat építi a kiválasztott mezőhöz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_ROUTE_TO_ROAD</Tag>
@@ -130,6 +141,7 @@
 		<French>Mode Route vers... (basique)</French>
 		<German>Straße nach-Modus (einfache Straße)</German>
 		<Russian>Строить дорогу до точки ([COLOR_HIGHLIGHT_TEXT]обычная дорога[COLOR_REVERT])</Russian>
+		<Hungarian>Útépítés Mód (egyszerű út)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_ROUTE_TO_ROAD_HELP</Tag>
@@ -138,6 +150,7 @@
 		<French>Construire la route la plus élémentaire jusqu'à la case choisie.</French>
 		<German>Befehlen Sie der Einheit, einfache Straßen bis zum gewählten Geländefeld zu bauen.</German>
 		<Russian>Приказывает юниту строить [COLOR_HIGHLIGHT_TEXT]обычную дорогу[COLOR_REVERT] к выбранной клетке</Russian>
+		<Hungarian>Az egység egyszerű utat építi a kiválasztott mezőhöz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_ROUTE_TO_COUNTRY_ROAD</Tag>
@@ -146,6 +159,7 @@
 		<French>Mode Route vers... (route de gravier)</French>
 		<German>Straße nach-Modus (Landstraße)</German>
 		<Russian>Строить дорогу до точки ([COLOR_HIGHLIGHT_TEXT]гравийная дорога[COLOR_REVERT])</Russian>
+		<Hungarian>Útépítés Mód (kövezett út)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_ROUTE_TO_COUNTRY_ROAD_HELP</Tag>
@@ -154,6 +168,7 @@
 		<French>Construire une route de gravier jusqu'à la case choisie.</French>
 		<German>Befehlen Sie der Einheit, Landstraßen bis zum gewählten Geländefeld zu bauen.</German>
 		<Russian>Приказывает юниту строить [COLOR_HIGHLIGHT_TEXT]гравийную дорогу[COLOR_REVERT] к выбранной клетке</Russian>
+		<Hungarian>Az egység kövezett utat építi a kiválasztott mezőhöz.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_SAVE_PLOT_NIFS</Tag>
@@ -171,6 +186,7 @@
 		<German>Auswahlmodus</German>
 		<Italian>Modalità di selezione</Italian>
 		<Spanish>Modo Selección</Spanish>
+		<Hungarian>Kiválasztási Mód</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_SELECTION_HELP</Tag>
@@ -185,6 +201,7 @@
 		<Italian>Modalità segnale</Italian>
 		<Spanish>Modo letrero</Spanish>
 		<Russian>[COLOR_NEGATIVE_TEXT]Режим заметок[COLOR_REVERT]</Russian>
+		<Hungarian>Jel Mód</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_INTERFACEMODE_SIGN_HELP</Tag>

@@ -9,6 +9,7 @@
 		<Italian>Pellegrino (diff. min.)</Italian>
 		<Spanish>Peregrino (más fácil)</Spanish>
 		<Russian>Пилигрим (самый простой)</Russian>
+		<Hungarian>Zarándok (legkönnyebb)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_PILGRIM_HELP</Tag>
@@ -18,6 +19,7 @@
 		<German>Der Pilger-Schwierigkeitsgrad eignet sich perfekt für neue Spieler zum Einstieg.</German>
 		<Italian>Il livello di difficoltà "pellegrino" è l'ideale per imparare a giocare.</Italian>
 		<Spanish>La dificultad Peregrino es el lugar perfecto para que un jugador nuevo empiece a aprender.</Spanish>
+		<Hungarian>A Zarándok nehézség tökéletes egy új játékos számára a játék megismeréséhez.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_PIONEER</Tag>
@@ -28,6 +30,7 @@
 		<Italian>Pioniere</Italian>
 		<Spanish>Pionero</Spanish>
 		<Russian>Первопроходец</Russian>
+		<Hungarian>Utász</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_PIONEER_HELP</Tag>
@@ -37,6 +40,7 @@
 		<German>Der Pionier-Schwierigkeitsgrad eignet sich gut für neue Spieler zum Einstieg, die bereits mit dem ursprünglichen Colonization vertraut sind.</German>
 		<Italian>Il livello "pioniere" è un buon punto di partenza per un nuovo giocatore che comunque conosce Colonization.</Italian>
 		<Spanish>El ajuste Pionero es un buen lugar para que empiece un jugador familiarizado con el Colonization original.</Spanish>
+		<Hungarian>Az Utász nehézség jó kiindulópont egy új játékos számára, aki ismeri az eredeti Colonizationt.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_EXPLORER</Tag>
@@ -47,6 +51,7 @@
 		<Italian>Esploratore</Italian>
 		<Spanish>Explorador</Spanish>
 		<Russian>Исследователь</Russian>
+		<Hungarian>Felfedező</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_EXPLORER_HELP</Tag>
@@ -56,6 +61,7 @@
 		<German>Im Kundschafter-Schwierigkeitsgrad hat die KI dem Spieler gegenüber weder einen Vorteil noch einen Nachteil.</German>
 		<Italian>Questo è il livello di difficoltà standard, in cui tu non hai vantaggi sull'IA e questa non ne ha su di te.</Italian>
 		<Spanish>Ésta es la dificultad estándar, en la que la IA no tiene ventaja sobre el jugador ni éste sobre ella.</Spanish>
+		<Hungarian>A Felfedező nehézség a normál nehézség, ahol az MI-knek nincs előnye veled szemben és neked sincs előnyöd velük szemben.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_CONQUISTADOR</Tag>
@@ -66,6 +72,7 @@
 		<Italian>Conquistador</Italian>
 		<Spanish>Conquistador</Spanish>
 		<Russian>Конкистадор</Russian>
+		<Hungarian>Konkvisztádor</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_CONQUISTADOR_HELP</Tag>
@@ -75,6 +82,7 @@
 		<German>Der Eroberer-Schwierigkeitsgrad eignet sich für erfahrene Spieler, um neue Strategien auszuprobieren.</German>
 		<Italian>Un buon livello di difficoltà per giocatori con esperienza che vogliono provare nuove strategie.</Italian>
 		<Spanish>Éste es un buen nivel de dificultad para los jugadores experimentados que quieran probar nuevas estrategias.</Spanish>
+		<Hungarian>A Konkvisztádor nehézség jó a tapasztalt játékosoknak, akik új stratégiákat próbálnak ki.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_GOVERNOR</Tag>
@@ -85,6 +93,7 @@
 		<Italian>Governatore</Italian>
 		<Spanish>Gobernante</Spanish>
 		<Russian>Губернатор</Russian>
+		<Hungarian>Kormányzó</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_GOVERNOR_HELP</Tag>
@@ -94,6 +103,7 @@
 		<German>Der Gouverneur-Schwierigkeit eignet sich hervorragend für erfahrene Spieler, die eine neue Herausforderung suchen.</German>
 		<Italian>Un livello di difficoltà ottimo per giocatori esperti in cerca di una sfida.</Italian>
 		<Spanish>Éste es nivel de dificultad ideal para los jugadores experimentados que quieran nuevos retos.</Spanish>
+		<Hungarian>A Kormányzó nehézség nagyszerű a tapasztalt játékosok számára, akik kihívást keresnek.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_PATRIOT</Tag>
@@ -104,6 +114,7 @@
 		<Italian>Patriota</Italian>
 		<Spanish>Patriota</Spanish>
 		<Russian>Патриот</Russian>
+		<Hungarian>Hazafi</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_PATRIOT_HELP</Tag>
@@ -113,6 +124,7 @@
 		<German>Der Patriot-Schwierigkeitsgrad eignet sich für Colonization-Experten, die ihre Fähigkeiten auf die Probe stellen wollen.</German>
 		<Italian>La difficoltà "patriota" è dedicata ai giocatori esperti di Colonization che vogliono mettere alla prova la propria abilità.</Italian>
 		<Spanish>La dificultad Patriota es para los jugadores expertos de Colonization que quieran poner a prueba su habilidad.</Spanish>
+		<Hungarian>A Hazafi nehézségi fokozat a tapasztalt kolonizációs játékosoknak szól, akik szeretnék kipróbálni tudásukat.</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_REVOLUTIONARY</Tag>
@@ -123,6 +135,7 @@
 		<Italian>Rivoluzionario (max)</Italian>
 		<Spanish>Revoluc. (más difícil)</Spanish>
 		<Russian>Революционер (самый сложный)</Russian>
+		<Hungarian>Forradalmi (legnehezebb)</Hungarian>
 	</TEXT>
 	<TEXT>
 		<Tag>TXT_KEY_HANDICAP_REVOLUTIONARY_HELP</Tag>
@@ -132,5 +145,6 @@
 		<German>Der Revolutionär-Schwierigkeitsgrad ist nicht einmal annähernd fair, aber so ist das Leben. Viel Glück!</German>
 		<Italian>Questo livello di difficoltà è davvero ingiusto, ma del resto lo è anche la vita. Buona fortuna!</Italian>
 		<Spanish>Esta dificultad no es justa ni por asomo, como la vida misma. Buena suerte.</Spanish>
+		<Hungarian>A Forradalmi nehézség távolról sem igazságos, de az élet sem az. Sok szerencsét!</Hungarian>
 	</TEXT>
 </Civ4GameText>
